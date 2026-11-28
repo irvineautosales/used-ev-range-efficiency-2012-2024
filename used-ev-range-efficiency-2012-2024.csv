@@ -1,0 +1,764 @@
+epa_id,year,make,model,base_model,vehicle_class,drive,motor,epa_range_mi,range_city_mi,range_highway_mi,kwh_per_100mi,mpge_combined,mpge_city,mpge_highway,charge_240v_hours,annual_fuel_cost_usd_epa
+31893,2012,Azure Dynamics,Transit Connect Electric Van/Wagon,Transit Connect Electric Van/Wagon,Special Purpose Vehicle 2WD,Front-Wheel Drive,52 kW AC Induction,56,56.8,55.7,54,62,62,62,8,1200
+33383,2012,BYD,e6,e6,Sport Utility Vehicle - 2WD,Front-Wheel Drive,75 kW AC PMSM,122,120.1,124.8,54,62,60,64,6,1200
+32277,2012,CODA Automotive,CODA,CODA,Subcompact Cars,Front-Wheel Drive,100 kW DCPM,88,93.6,93.6,46,73,77,68,6,1050
+32278,2012,Ford,Focus Electric,Focus,Compact Cars,Front-Wheel Drive,107 kW AC Induction,76,79.8,71.5,32,105,110,99,4,700
+31673,2012,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Rear-Wheel Drive,49 kW DCPM,62,68.6,54.8,30,112,126,99,7,700
+32154,2012,Nissan,Leaf,Leaf,Midsize Cars,Front-Wheel Drive,80 kW DCPM,73,77.2,67.3,34,99,106,92,7,750
+32557,2012,Tesla,Model S,Model S,Large Cars,Rear-Wheel Drive,260 kW AC Induction,265,262.7,266.8,38,89,88,90,12,850
+33308,2012,Toyota,RAV4 EV,RAV4,Sport Utility Vehicle - 2WD,Front-Wheel Drive,115 kW AC Induction,103,107,98.9,44,76,78,74,6,1000
+34860,2013,BYD,e6,e6,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,75 kW AC PMSM,127,121.1,133.9,54,63,61,65,6,1200
+33337,2013,CODA Automotive,CODA,CODA,Subcompact Cars,Front-Wheel Drive,100 kW DCPM,88,93.6,81.3,46,73,77,68,6,1050
+33396,2013,Fiat,500e,500e,Minicompact Cars,Front-Wheel Drive,82 kW ACIPM,87,91.8,81.5,29,116,122,108,4,650
+33024,2013,Ford,Focus Electric,Focus,Compact Cars,Front-Wheel Drive,107 kW AC PMSM,76,79.8,71.5,32,105,110,99,4,700
+33265,2013,Honda,Fit EV,Fit,Small Station Wagons,Front-Wheel Drive,92 kW DCPM,82,89.8,73.6,29,118,132,105,4,650
+33358,2013,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Rear-Wheel Drive,49 kW DCPM,62,68.6,54.8,30,112,126,99,7,700
+33558,2013,Nissan,Leaf,Leaf,Midsize Cars,Front-Wheel Drive,80 kW DCPM,75,82,65.6,29,115,129,102,7,650
+33307,2013,Scion,iQ EV,iQ,Minicompact Cars,Front-Wheel Drive,,38,42.4,31.6,28,121,138,105,4,650
+33612,2013,Tesla,Model S (40 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,225 kW AC Induction,139,138.5,140.7,36,94,93,96,6,800
+33367,2013,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,225 kW AC Induction,208,205.7,210.7,35,95,94,97,10,800
+33368,2013,Tesla,Model S (85 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,270 kW AC Induction,265,262.7,266.8,38,89,88,90,12,850
+33397,2013,Toyota,RAV4 EV,RAV4,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,115 kW AC Induction,103,107,98.9,44,76,78,74,6,1000
+33305,2013,smart,fortwo electric drive convertible,fortwo,Two Seaters,Rear-Wheel Drive,55 kW DCPM,68,75.8,59.1,32,107,122,93,6,700
+33306,2013,smart,fortwo electric drive coupe,fortwo,Two Seaters,Rear-Wheel Drive,55 kW DCPM,68,75.8,59.1,32,107,122,93,6,700
+35207,2014,BMW,i3 BEV,i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,81,89,71.6,27,124,137,111,4,600
+34859,2014,BYD,e6,e6,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,75 kW AC PMSM,127,121.1,133.9,54,63,61,65,6,1200
+33640,2014,Chevrolet,Spark EV,Spark,Subcompact Cars,Front-Wheel Drive,104 kW AC Induction,82,87.8,74.8,28,119,128,109,7,650
+34392,2014,Fiat,500e,500e,Minicompact Cars,Front-Wheel Drive,82 kW ACIPM,87,91.8,81.5,29,116,122,108,4,650
+34130,2014,Ford,Focus Electric,Focus,Compact Cars,Front-Wheel Drive,107 kW AC PMSM,76,79.8,71.5,32,105,110,99,3.6,700
+33905,2014,Honda,Fit EV,Fit,Small Station Wagons,Front-Wheel Drive,92 kW DCPM,82,89.8,73.6,29,118,132,105,4,650
+35247,2014,Mercedes-Benz,B-Class Electric Drive,B-Class Electric Drive,Midsize Cars,Front-Wheel Drive,132 kW AC Induction,87,88.5,86.2,40,84,85,83,3.5,900
+34901,2014,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Rear-Wheel Drive,49 kW DCPM,62,68.6,54.8,30,112,126,99,7,700
+34699,2014,Nissan,Leaf,Leaf,Midsize Cars,Front-Wheel Drive,80 kW DCPM,84,92,74,30,114,126,101,8,700
+34776,2014,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,225 kW AC Induction (60 kW-hr battery pack),208,205.7,210.7,35,95,94,97,10,800
+34775,2014,Tesla,Model S (85 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,270 kW AC Induction (85 kW-hr battery pack),265,262.7,266.8,38,89,88,90,12,850
+35994,2014,Tesla,Model S AWD (85 kW-hr battery pack),Model S,Large Cars,4-Wheel Drive,180 and 350 kW AC Induction (85 kW-hr battery pack),242,233.5,253.2,38,89,86,94,12,850
+34425,2014,Toyota,RAV4 EV,RAV4,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,115 kW AC Induction,103,107,98.9,44,76,78,74,6,1000
+34393,2014,smart,fortwo electric drive convertible,fortwo,Two Seaters,Rear-Wheel Drive,55 kW DCPM,68,76,59,32,107,122,93,6,700
+34394,2014,smart,fortwo electric drive coupe,fortwo,Two Seaters,Rear-Wheel Drive,55 kW DCPM,68,76,59,32,107,122,93,6,700
+36016,2015,BMW,i3 BEV,i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,81,89,71.6,27,124,137,111,4,600
+35120,2015,Chevrolet,Spark EV,Spark,Subcompact Cars,Front-Wheel Drive,104 kW ACPM,82,87.8,74.8,28.3,119,128,109,7,650
+35206,2015,Fiat,500e,500e,Minicompact Cars,Front-Wheel Drive,82 kW AC Induction,87,91.8,81.5,29.2,116,122,108,4,650
+35970,2015,Ford,Focus Electric,Focus,Compact Cars,Front-Wheel Drive,107 kW AC PMSM,76,79.8,71.5,32,105,110,99,3.6,700
+35601,2015,Kia,Soul Electric,Soul,Small Station Wagons,Front-Wheel Drive,81 kW AC PMSM,93,103.6,79.7,32.0,105,120,92,4,700
+35960,2015,Mercedes-Benz,B-Class Electric Drive,B-Class Electric Drive,Midsize Cars,Front-Wheel Drive,132 kW AC Induction,87,89,85,40,84,85,82,3.5,900
+34918,2015,Nissan,Leaf,Leaf,Midsize Cars,Front-Wheel Drive,80 kW DCPM,84,92,74,29.6,114,126,101,8,650
+36017,2015,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,225 kW AC Induction (60 kW-hr battery pack),208,205.7,210.7,35,95,94,97,10,800
+35980,2015,Tesla,Model S (85 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,270 kW AC Induction (85 kW-hr battery pack),265,262.7,266.8,38,89,88,90,12,850
+37236,2015,Tesla,Model S (90 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,285 kW AC Induction (90 kW-hr battery pack),265,262.7,266.8,38,89,88,90,12,850
+36126,2015,Tesla,Model S AWD - 70D,Model S,Large Cars,All-Wheel Drive,140 (front) 140 (rear) (70 kW-hr battery pack),240,242.8,246.4,33,101,101,102,12,750
+36009,2015,Tesla,Model S AWD - 85D,Model S,Large Cars,All-Wheel Drive,140 (front) 140 (rear) (85 kW-hr battery pack),270,257.1,285.3,34,100,95,106,12,750
+36786,2015,Tesla,Model S AWD - 90D,Model S,Large Cars,All-Wheel Drive,140 (front) 140 (rear) (90 kW-hr battery pack),270,257.1,285.3,34,100,95,106,12,750
+36008,2015,Tesla,Model S AWD - P85D,Model S,Large Cars,All-Wheel Drive,164 (front) 350 (rear) (85 kW-hr battery pack),253,242.3,265.5,36,93,89,98,12,800
+36787,2015,Tesla,Model S AWD - P90D,Model S,Large Cars,All-Wheel Drive,164 (front) 350 (rear) (90 kW-hr battery pack),253,242.3,265.5,36,93,89,98,12,800
+35849,2015,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Front-Wheel Drive,85 kW AC PMSM,83,88.9,75.2,29.2,116,126,105,4,650
+35858,2015,smart,fortwo electric drive convertible,fortwo,Two Seaters,Rear-Wheel Drive,55 kW DCPM,68,76,59,31.5,107,122,93,6,700
+35859,2015,smart,fortwo electric drive coupe,fortwo,Two Seaters,Rear-Wheel Drive,55 kW DCPM,68,76,59,31.5,107,122,93,6,700
+37216,2016,BMW,i3 BEV,i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,81,89,71.6,27,124,137,111,4,600
+37800,2016,BYD,e6,e6,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,75 kW DCPM,187,188.7,184.3,47,72,73,71,5,1050
+36996,2016,Chevrolet,Spark EV,Spark,Subcompact Cars,Front-Wheel Drive,105 kW ACPM,82,87.8,74.8,28.3,119,128,109,7,650
+37156,2016,Fiat,500e,500e,Minicompact Cars,Front-Wheel Drive,82 kW AC Induction,84,90.0,76.7,30.0,112,121,103,4,650
+36978,2016,Ford,Focus Electric,Focus,Compact Cars,Front-Wheel Drive,107 kW AC PMSM,76,79.8,71.5,32,105,110,99,3.6,700
+36553,2016,Kia,Soul Electric,Soul,Small Station Wagons,Front-Wheel Drive,81 kW AC PMSM,93,103.6,79.7,32.0,105,120,92,4,700
+36997,2016,Mercedes-Benz,B250e,B-Class Electric Drive,Midsize Cars,Front-Wheel Drive,132 kW AC Induction,87,89,85,40.2,84,85,82,3.5,900
+36023,2016,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Rear-Wheel Drive,49 kW DCPM,62,68.6,54.8,30,112,126,99,7,700
+37066,2016,Nissan,Leaf (24 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,80 kW DCPM,84,92,74,29.6,114,126,101,8,650
+37067,2016,Nissan,Leaf (30 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,80 kW DCPM,107,116,95,30.0,112,124,101,6,650
+38170,2016,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,285 kW AC Induction (60 kW-hr battery pack),210,207.5,214.8,34,99,98,101,10,750
+37233,2016,Tesla,Model S (70 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,285 kW AC Induction (70 kW-hr battery pack),234,234,234.3,38,89,88,90,10,850
+37421,2016,Tesla,Model S (75 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,285 kW AC Induction (75 kW-hr battery pack),249,246.1,252.7,34,98,97,100,12,750
+37234,2016,Tesla,Model S (85 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,285 kW AC Induction (85 kW-hr battery pack),265,262.7,266.8,38,89,88,90,12,850
+37235,2016,Tesla,Model S (90 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,285 kW AC Induction (90 kW-hr battery pack),265,262.7,266.8,38,89,88,90,12,850
+38171,2016,Tesla,Model S AWD - 60D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (60 kW-hr battery pack),218,221.1,226.9,32,104,101,107,12,700
+37238,2016,Tesla,Model S AWD - 70D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (70 kW-hr battery pack),240,242.8,246.4,33,101,101,102,12,750
+37422,2016,Tesla,Model S AWD - 75D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (75 kW-hr battery pack),259,255,264.6,33,103,102,105,12,750
+37239,2016,Tesla,Model S AWD - 85D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (85 kW-hr battery pack),270,257.1,285.3,34,100,95,106,12,750
+37240,2016,Tesla,Model S AWD - 90D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (90 kW-hr battery pack),294,285.7,303.2,33,103,101,107,12,750
+38172,2016,Tesla,Model S AWD - P100D,Model S,Large Cars,All-Wheel Drive,193 (front) 375 (rear) (100 kW-hr battery pack),315,305.9,346.9,35,98,92,105,12,800
+37241,2016,Tesla,Model S AWD - P85D,Model S,Large Cars,All-Wheel Drive,193 (front) 375 (rear) (85 kW-hr battery pack),253,242.3,265.5,36,93,89,98,12,800
+37242,2016,Tesla,Model S AWD - P90D,Model S,Large Cars,All-Wheel Drive,193 (front) 375 (rear) (90 kW-hr battery pack),270,259.6,283.4,35,95,91,100,12,800
+38173,2016,Tesla,Model X AWD - 60D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (60 kW-hr battery pack),200,196.5,203.2,36,93,91,94,12,800
+37423,2016,Tesla,Model X AWD - 75D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (75 kW-hr battery pack),238,233.7,242.2,36,93,91,95,12,800
+36979,2016,Tesla,Model X AWD - 90D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (90 kW-hr battery pack),257,252.4,262.7,37,92,90,94,12,850
+38500,2016,Tesla,Model X AWD - P100D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 375 (rear) (100 kW-hr battery pack),289,276.1,305.8,39,86,81,92,12,900
+36980,2016,Tesla,Model X AWD - P90D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 375 (rear) (90 kW-hr battery pack),250,247.3,252.7,38,89,89,90,12,850
+36834,2016,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Front-Wheel Drive,85 kW AC PMSM,83,88.9,75.2,29.2,116,126,105,3.7,650
+36860,2016,smart,fortwo electric drive convertible,fortwo,Two Seaters,Rear-Wheel Drive,55 kW DCPM,68,76,59,31.5,107,122,93,6,700
+36861,2016,smart,fortwo electric drive coupe,fortwo,Two Seaters,Rear-Wheel Drive,55 kW DCPM,68,76,59,31.5,107,122,93,6,700
+38000,2017,BMW,i3 BEV (60  Amp-hour battery),i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,81,89,71.6,27,124,137,111,4,600
+38001,2017,BMW,i3 BEV (94 Amp-hour battery),i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,114,123.8,101.9,29,118,129,106,5,650
+38591,2017,BYD,e6,e6,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,75 kW DCPM,187,188.7,184.3,47,72,73,71,5,1050
+38187,2017,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,238,255.1,217.4,28.3,119,128,110,9.3,650
+37798,2017,Fiat,500e,500e,Minicompact Cars,Front-Wheel Drive,82 kW AC Induction,84,90.0,76.7,30.0,112,121,103,4,650
+38505,2017,Ford,Focus Electric,Focus,Compact Cars,Front-Wheel Drive,107 kW AC PMSM,115,125.8,101.7,31,107,118,96,5.5,700
+39191,2017,Honda,Clarity EV,Clarity,Midsize Cars,Front-Wheel Drive,120 kW AC PMSM,89,96.7,78.9,30,114,126,103,4,700
+38431,2017,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Front-Wheel Drive,88 kW AC PMSM,124,135.4,110,25,136,150,122,4,550
+38168,2017,Kia,Soul Electric,Soul,Small Station Wagons,Front-Wheel Drive,81 kW AC PMSM,93,103.6,79.7,32.0,105,120,92,4,700
+38002,2017,Mercedes-Benz,B250e,B-Class Electric Drive,Midsize Cars,Front-Wheel Drive,132 kW AC Induction,87,89,85,40.2,84,85,82,3.5,900
+37293,2017,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Rear-Wheel Drive,49 kW DCPM,59,63.9,54,30,112,121,102,7,700
+38428,2017,Nissan,Leaf,Leaf,Midsize Cars,Front-Wheel Drive,80 kW DCPM,107,116,95,30.0,112,124,101,6,650
+39769,2017,Tesla,Model 3 Long Range,Model 3,Midsize Cars,Rear-Wheel Drive,192 kW AC 3-Phase,310,321.9,295.5,26.8,126,131,120,12,600
+38557,2017,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,285 kW AC Induction (60 kW-hr battery pack),210,207.5,214.8,34,99,98,101,10,750
+38558,2017,Tesla,Model S (75 kW-hr battery pack),Model S,Large Cars,Rear-Wheel Drive,285 kW AC Induction (75 kW-hr battery pack),249,246.1,252.7,34,98,97,100,12,750
+38640,2017,Tesla,Model S AWD - 100D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (100 kW-hr battery pack),335,333.1,337.2,33,102,101,102,12,750
+38523,2017,Tesla,Model S AWD - 60D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (60 kW-hr battery pack),218,221.1,226.9,32,104,101,107,12,700
+38524,2017,Tesla,Model S AWD - 75D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (75 kW-hr battery pack),259,255,264.6,33,103,102,105,12,750
+38569,2017,Tesla,Model S AWD - 90D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (90 kW-hr battery pack),294,286.8,302.7,32,104,102,107,12,700
+38525,2017,Tesla,Model S AWD - P100D,Model S,Large Cars,All-Wheel Drive,193 (front) 375 (rear) (100 kW-hr battery pack),315,305.9,346.9,35,98,92,105,12,800
+38537,2017,Tesla,Model S AWD - P90D,Model S,Large Cars,All-Wheel Drive,193 (front) 375 (rear) (90 kW-hr battery pack),270,259.4,282.9,35,95,92,100,12,800
+39831,2017,Tesla,Model X AWD - 100D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (100 kW-hr battery pack),295,291.3,299.5,38.7,87,86,89,12,850
+38526,2017,Tesla,Model X AWD - 60D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (60 kW-hr battery pack),200,196.5,203.2,36,93,91,94,12,800
+38527,2017,Tesla,Model X AWD - 75D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (75 kW-hr battery pack),238,233.7,242.2,36,93,91,95,12,800
+38528,2017,Tesla,Model X AWD - 90D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (90 kW-hr battery pack),257,252.4,262.7,37,92,90,94,12,850
+38530,2017,Tesla,Model X AWD - P100D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 375 (rear) (100 kW-hr battery pack),289,276.1,305.8,39,86,81,92,12,900
+38529,2017,Tesla,Model X AWD - P90D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 375 (rear) (90 kW-hr battery pack),250,247.3,252.7,38,89,89,90,12,850
+38549,2017,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Front-Wheel Drive,100 kW AC PMSM,125,130.3,117.7,28.4,119,126,111,5.3,650
+39603,2017,smart,fortwo electric drive convertible,fortwo,Two Seaters,Rear-Wheel Drive,60 KW AC Synchronous,57,62,50,33,102,112,91,3,750
+39192,2017,smart,fortwo electric drive coupe,fortwo,Two Seaters,Rear-Wheel Drive,60 KW AC Synchronous,58,63,51,31,108,124,94,3,700
+39854,2018,BMW,i3 (94Ah),i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,114,123.8,101.9,28.6,118,129,106,5,650
+39855,2018,BMW,i3s (94Ah),i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,107,118.2,93.3,30.0,112,126,99,5,650
+39880,2018,BYD,e6,e6,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,75 kW DCPM,187,188.7,184.3,46.6,72,73,71,5,1050
+39786,2018,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,238,255.1,217.4,28.3,119,128,110,9.3,650
+39959,2018,Fiat,500e,500e,Minicompact Cars,Front-Wheel Drive,82 kW AC Induction,84,90,76.6,30.0,112,121,103,4,650
+39640,2018,Ford,Focus Electric,Focus,Compact Cars,Front-Wheel Drive,107 kW AC PMSM,115,125.8,101.7,31.5,107,118,96,5.5,700
+40044,2018,Honda,Clarity EV,Clarity,Midsize Cars,Front-Wheel Drive,120 kW AC PMSM,89,96.7,78.9,29.5,114,126,103,4,650
+39641,2018,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Front-Wheel Drive,88 kW AC PMSM,124,135.4,110,25,136,150,122,4,550
+39322,2018,Kia,Soul Electric,Soul,Small Station Wagons,Front-Wheel Drive,81 kW AC PMSM,111,125.1,94.6,31.2,108,124,93,5,700
+39860,2018,Nissan,Leaf,Leaf,Midsize Cars,Front-Wheel Drive,110 kW DCPM,151,166,132.8,30.0,112,125,100,8,700
+39836,2018,Tesla,Model 3 Long Range,Model 3,Midsize Cars,Rear-Wheel Drive,202 kW AC 3-Phase,310,324.1,292.8,25.9,130,136,123,10,600
+40385,2018,Tesla,Model 3 Long Range  AWD,Model 3,Midsize Cars,All-Wheel Drive,147 and 188 kW AC 3-Phase,310,320.2,297.2,28.9,116,120,112,10,650
+40386,2018,Tesla,Model 3 Long Range  AWD Performance,Model 3,Midsize Cars,All-Wheel Drive,147 and 202 kW AC 3-Phase,310,320.2,297.2,28.9,116,120,112,10,650
+41056,2018,Tesla,Model 3 Mid Range,Model 3,Midsize Cars,Rear-Wheel Drive,202 kW AC 3-Phase,260,270.1,247.6,27.5,123,128,117,10,600
+39839,2018,Tesla,Model S 100D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (100 kW-hr battery pack),335,333.1,337.2,33.2,102,101,102,12,750
+39838,2018,Tesla,Model S 75D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (75 kW-hr battery pack),259,255,264.6,32.6,103,102,105,12,750
+39837,2018,Tesla,Model S 75kWh,Model S,Large Cars,Rear-Wheel Drive,270 kW AC Induction (75 kW-hr battery pack),249,246.1,252.7,34.2,98,97,100,10,750
+39840,2018,Tesla,Model S P100D,Model S,Large Cars,All-Wheel Drive,193 (front) 375 (rear) (100 kW-hr battery pack),315,297.1,336.9,34.6,98,92,105,12,800
+39842,2018,Tesla,Model X 100D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (100 kW-hr battery pack),295,291.3,299.5,38.7,87,86,89,12,850
+39841,2018,Tesla,Model X 75D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (75 kW-hr battery pack),238,233.7,242.2,36.2,93,91,95,12,800
+39843,2018,Tesla,Model X P100D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 375 (rear) (100 kW-hr battery pack),289,279.9,300.2,39.5,85,83,89,12,900
+39871,2018,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Front-Wheel Drive,100 kW AC PMSM,125,130.3,117.7,28.4,119,126,111,5.3,650
+39785,2018,smart,fortwo electric drive convertible,fortwo,Two Seaters,Rear-Wheel Drive,60 KW AC Synchronous,57,62,50,33,102,112,91,3,750
+39784,2018,smart,fortwo electric drive coupe,fortwo,Two Seaters,Rear-Wheel Drive,60 KW AC Synchronous,58,63,51,31,108,124,94,3,700
+41393,2019,Audi,e-tron,e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 172 kW Asynchron 3-Phase,204,205.4,202.9,45.6,74,74,73,10,1050
+41054,2019,BMW,i3,i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,153,166.5,136.4,29.8,113,124,102,5,650
+41055,2019,BMW,i3s,i3,Subcompact Cars,Rear-Wheel Drive,135 kW AC Induction,153,166.5,136.4,29.8,113,124,102,5,650
+40520,2019,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,238,255.1,217.4,28.3,119,128,110,9.3,650
+41143,2019,Fiat,500e,500e,Minicompact Cars,Front-Wheel Drive,82 kW AC Induction,84,90,76.6,30.0,112,121,103,4,650
+41185,2019,Honda,Clarity EV,Clarity,Midsize Cars,Front-Wheel Drive,120 kW AC PMSM,89,96.7,78.9,29.5,114,126,103,4,650
+40384,2019,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Front-Wheel Drive,88 kW AC PMSM,124,135.4,110,25,136,150,122,4,550
+40585,2019,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC PMSM,258,284.1,226.0,28,120,132,108,9,650
+40986,2019,Jaguar,I-Pace,I-Pace,Small Sport Utility Vehicle 4WD,4-Wheel Drive,147 and 147 kW AC 3-Phase,234,244.8,220.8,44.3,76,80,72,13,1000
+41060,2019,Kia,Niro Electric,Niro,Small Station Wagons,Front-Wheel Drive,150 kW IPMSM,239,259,213.6,30.0,112,123,102,9.5,700
+40768,2019,Kia,Soul Electric,Soul,Small Station Wagons,Front-Wheel Drive,81 kW AC PMSM,111,125.1,94.6,31.2,108,124,93,5,700
+40812,2019,Nissan,Leaf (40 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,110 kW DCPM,150,165.2,132.4,30.2,112,124,99,8,700
+41276,2019,Nissan,Leaf (62 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,160 kW DCPM,226,245,202.2,31,108,118,97,11,700
+41277,2019,Nissan,Leaf SV/SL (62 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,160 kW DCPM,215,233.7,192.5,32.3,104,114,94,11,750
+41189,2019,Tesla,Model 3 Long Range,Model 3,Midsize Cars,Rear-Wheel Drive,211 kW AC 3-Phase,310,324.1,292.8,25.9,130,136,123,10,600
+41190,2019,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,All-Wheel Drive,147 and 188 kW AC 3-Phase,310,320.2,297.2,28.9,116,120,112,10,650
+41191,2019,Tesla,Model 3 Long Range AWD Performance,Model 3,Midsize Cars,All-Wheel Drive,147 and 211 kW AC 3-Phase,310,320.2,297.2,28.9,116,120,112,10,650
+41188,2019,Tesla,Model 3 Mid Range,Model 3,Midsize Cars,Rear-Wheel Drive,211 kW AC 3-Phase,264,274.1,251.2,27.5,123,128,117,10,600
+41415,2019,Tesla,Model 3 Standard Range,Model 3,Midsize Cars,Rear-Wheel Drive,211 kW AC 3-Phase,220,230.5,206.3,25.7,131,138,124,8.5,600
+41416,2019,Tesla,Model 3 Standard Range Plus,Model 3,Midsize Cars,Rear-Wheel Drive,211 kW AC 3-Phase,240,253,224.1,25.4,133,140,124,9.5,550
+41193,2019,Tesla,Model S 100D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (100 kW-hr battery pack),335,333.1,337.2,33.2,102,101,102,12,750
+41192,2019,Tesla,Model S 75D,Model S,Large Cars,All-Wheel Drive,193 (front) 193 (rear) (75 kW-hr battery pack),259,255,264.6,32.6,103,102,105,12,750
+41417,2019,Tesla,Model S Long Range,Model S,Large Cars,All-Wheel Drive,193 and 205 kW AC 3-Phase,370,381.5,355.9,30.3,111,115,107,12,700
+41194,2019,Tesla,Model S P100D,Model S,Large Cars,All-Wheel Drive,193 (front) 375 (rear) (100 kW-hr battery pack),315,297.1,336.9,34.6,98,92,105,12,800
+41418,2019,Tesla,Model S Performance (19in Wheels),Model S,Large Cars,All-Wheel Drive,193 and 205 kW AC 3-Phase,345,346,343.8,32.4,104,104,104,12,750
+41419,2019,Tesla,Model S Performance (21in Wheels),Model S,Large Cars,All-Wheel Drive,193 and 205 kW AC 3-Phase,325,328.6,320.7,34.7,97,98,96,12,800
+41513,2019,Tesla,Model S Standard Range,Model S,Large Cars,All-Wheel Drive,193 and 205 kW AC 3-Phase,285,295.4,272.9,30.8,109,113,105,9.2,700
+41196,2019,Tesla,Model X 100D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (100 kW-hr battery pack),295,291.3,299.5,38.7,87,86,89,12,850
+41195,2019,Tesla,Model X 75D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 193 (rear) (75 kW-hr battery pack),238,233.7,242.2,36.2,93,91,95,12,800
+41514,2019,Tesla,Model X Long Range,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"193 (front), 205/375 (rear) kW ACPM",325,333.2,314.9,35.0,96,99,93,12,800
+41197,2019,Tesla,Model X P100D,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 (front) 375 (rear) (100 kW-hr battery pack),289,279.9,300.2,39.5,85,83,89,12,900
+41515,2019,Tesla,Model X Performance (22in Wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"193 (front), 205/375 (rear) kW ACPM",270,274.3,264.2,42.8,79,80,77,12,950
+40769,2019,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Front-Wheel Drive,100 kW AC PMSM,125,130.6,117.9,28.4,119,126,111,5.3,650
+41187,2019,smart,EQ fortwo (convertible),fortwo,Two Seaters,Rear-Wheel Drive,60 KW AC Synchronous,57,62,50,33,102,112,91,3,750
+41186,2019,smart,EQ fortwo (coupe),fortwo,Two Seaters,Rear-Wheel Drive,60 KW AC Synchronous,58,63,51,31,108,124,94,3,700
+42674,2020,Audi,e-tron Sportback,e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 172 kW Asynchron 3-Phase,218,215.9,221.5,44.0,77,76,78,10,1000
+42512,2020,BMW,i3,i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,153,166.5,136.4,29.8,113,124,102,7,650
+42513,2020,BMW,i3s,i3,Subcompact Cars,Rear-Wheel Drive,135 kW AC Induction,153,166.5,136.4,29.8,113,124,102,7,650
+42088,2020,BYD,e6,e6,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,75 kW DCPM,187,188.7,184.3,46.6,72,73,71,5,1050
+42191,2020,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,259,277.7,235.1,28.7,118,127,108,10,650
+42273,2020,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Front-Wheel Drive,100 kW AC PMSM,170,183.8,153.3,25.4,133,145,121,5.8,550
+42089,2020,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC PMSM,258,284.1,226.0,27.5,120,132,108,9,600
+41413,2020,Jaguar,I-Pace,I-Pace,Small Sport Utility Vehicle 4WD,4-Wheel Drive,147 and 147 kW AC 3-Phase,234,244.8,221,44.3,76,80,72,13,1000
+42514,2020,Kia,Niro Electric,Niro,Small Station Wagons,Front-Wheel Drive,150 kW IPMSM,239,259,213.6,30.0,112,123,102,9.5,700
+43412,2020,Kia,Soul Electric,Soul,Small Station Wagons,Front-Wheel Drive,201 kW AC PMSM,243,268.7,211.1,29.2,114,127,101,9.5,650
+42508,2020,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Front-Wheel Drive,135 kW DCPM,110,116.9,101.9,31.3,108,115,100,4,700
+42561,2020,Nissan,Leaf (40 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,110 kW DCPM,149,163.2,131.3,30.4,111,123,99,8,700
+42562,2020,Nissan,Leaf (62 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,160 kW DCPM,226,245.0,202.2,31.3,108,118,97,11,700
+42563,2020,Nissan,Leaf SV/SL (62 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,160 kW DCPM,215,233.7,192.5,32.3,104,114,94,11,750
+42590,2020,Porsche,Taycan 4S Perf Battery Plus,Taycan,Large Cars,All-Wheel Drive,120 kW ACPM,203,198.9,207.4,48.8,69,68,71,10.5,1100
+42383,2020,Porsche,Taycan Turbo,Taycan,Large Cars,All-Wheel Drive,170 kW ACPM,201,196.8,206.2,48.7,69,68,71,10,1100
+42427,2020,Porsche,Taycan Turbo S,Taycan,Large Cars,All-Wheel Drive,120 and 170 kW ACPM,192,190.2,194.2,49.9,68,67,68,10.5,1100
+42274,2020,Tesla,Model 3 Long Range,Model 3,Midsize Cars,Rear-Wheel Drive,211 kW AC 3-Phase,330,345,311.7,25.9,130,136,123,10,600
+42275,2020,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,All-Wheel Drive,147 and 188 kW AC 3-Phase,322,331.1,310.6,28.0,121,124,116,10,650
+42279,2020,Tesla,Model 3 Long Range Performance AWD (18in),Model 3,Midsize Cars,All-Wheel Drive,147 and 211 kW AC 3-Phase,322,332.2,319.2,28,121,124,116,10,650
+42280,2020,Tesla,Model 3 Long Range Performance AWD (19in),Model 3,Midsize Cars,All-Wheel Drive,147 and 211 kW AC 3-Phase,304,312.1,294.4,29.1,116,119,112,10,650
+42281,2020,Tesla,Model 3 Long Range Performance AWD (20in),Model 3,Midsize Cars,All-Wheel Drive,147 and 211 kW AC 3-Phase,299,312.1,283.3,29.9,113,118,107,10,650
+42276,2020,Tesla,Model 3 Mid Range,Model 3,Midsize Cars,Rear-Wheel Drive,211 kW AC 3-Phase,264,274.1,251.2,27.5,123,128,117,10,600
+42277,2020,Tesla,Model 3 Standard Range,Model 3,Midsize Cars,Rear-Wheel Drive,211 kW AC 3-Phase,220,230.5,206.3,25.7,131,138,124,8.5,600
+42278,2020,Tesla,Model 3 Standard Range Plus,Model 3,Midsize Cars,Rear-Wheel Drive,211 kW AC 3-Phase,250,260.9,232.1,24.0,141,148,132,8.5,550
+42282,2020,Tesla,Model S Long Range,Model S,Large Cars,All-Wheel Drive,193 and 205 kW AC 3-Phase,373,384.3,358.6,30.3,111,115,107,12,700
+42755,2020,Tesla,Model S Long Range Plus,Model S,Large Cars,All-Wheel Drive,193 and 375 kW AC 3-Phase,402,416.2,383.8,28.9,117,121,112,15.3,650
+42283,2020,Tesla,Model S Performance (19in Wheels),Model S,Large Cars,All-Wheel Drive,193 and 205 kW AC 3-Phase,348,349.2,347.0,32.4,104,104,104,12,750
+42284,2020,Tesla,Model S Performance (21in Wheels),Model S,Large Cars,All-Wheel Drive,193 and 205 kW AC 3-Phase,326,329.8,321.9,34.7,97,98,96,12,800
+42285,2020,Tesla,Model S Standard Range,Model S,Large Cars,All-Wheel Drive,193 and 205 kW AC 3-Phase,287,297.5,274.8,30.8,109,113,105,9.2,700
+42286,2020,Tesla,Model X Long Range,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 and 205 kW AC 3-Phase,328,336.3,317.8,35.0,96,99,93,12,800
+43413,2020,Tesla,Model X Long Range Plus,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 and 205 kW AC 3-Phase,351,362.5,336.7,32.2,105,108,101,12,700
+42287,2020,Tesla,Model X Performance (20in Wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,205 and 375 kW AC 3-Phase,305,306.6,302.2,37.6,90,90,89,12,850
+42288,2020,Tesla,Model X Performance (22in Wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,205 and 375 kW AC 3-Phase,272,276.3,266.2,42.8,79,80,77,12,950
+42289,2020,Tesla,Model X Standard Range,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,193 and 205 kW AC 3-Phase,258,265.9,247.9,33.3,101,105,98,9.2,750
+42916,2020,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,158 and 203 kW AC 3-Phase,316,330.7,297.4,27.9,121,127,114,10,650
+42474,2020,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,147 and 211 kW AC 3-Phase,315,334.0,291.0,28.0,121,129,112,10,650
+42816,2020,Tesla,Model Y Performance AWD (21in Wheels),Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,158 and 219 kW AC 3-Phase,291,301.9,277.2,30.4,111,116,106,10,700
+43498,2021,Audi,e-tron,e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 172 kW Asynchron 3-Phase,222,222.7,221.9,43.4,78,78,77,10,1000
+43499,2021,Audi,e-tron Sportback,e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 172 kW Asynchron 3-Phase,218,216.0,221.5,44.0,77,76,78,10,1000
+43819,2021,BMW,i3,i3,Subcompact Cars,Rear-Wheel Drive,125 kW AC Induction,153,166.5,136.4,29.8,113,124,102,7,650
+43662,2021,BMW,i3s,i3,Subcompact Cars,Rear-Wheel Drive,135 kW AC Induction,153,166.5,136.4,29.8,113,124,102,7,650
+43663,2021,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,259,277.7,235.1,28.7,118,127,108,10,650
+43602,2021,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Station Wagons,All-Wheel Drive,198 and 198 kW AC PMSM,211,225.5,193.7,36.4,93,100,86,8.5,800
+43603,2021,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Station Wagons,All-Wheel Drive,209 and 209 kW AC PMSM,270,286.4,249.2,37.3,90,96,84,10.7,850
+44797,2021,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Station Wagons,All-Wheel Drive,179 and 179 kW AC PMSM,270,288.1,247.9,40.2,84,90,77,10.3,900
+44798,2021,Ford,Mustang Mach-E GT Performance,Mustang Mach-E,Small Station Wagons,All-Wheel Drive,179 and 179 kW AC PMSM,260,278.2,237.8,41.2,82,88,75,10.1,950
+43604,2021,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Station Wagons,Rear-Wheel Drive,198 kW AC PMSM,230,242.4,215,33.9,100,105,93,8.8,750
+43683,2021,Ford,Mustang Mach-E RWD California Route 1,Mustang Mach-E,Small Station Wagons,Rear-Wheel Drive,216 kW ACPM,305,323.5,281.8,33.3,101,108,94,11.4,750
+43605,2021,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Station Wagons,Rear-Wheel Drive,216 kW AC PMSM,300,318.6,277.1,34.6,97,104,90,10.9,800
+43879,2021,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Front-Wheel Drive,100 kW AC PMSM,170,183.8,153.3,25.4,133,145,121,5.8,550
+43747,2021,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC PMSM,258,0,0,27,120,132,108,9,600
+43889,2021,Jaguar,I-Pace EV400,I-Pace,Small Sport Utility Vehicle 4WD,4-Wheel Drive,147 and 147 kW AC 3-Phase,234,244.8,221,44.3,76,80,72,13,1000
+43640,2021,Kandi,K27,K27,Compact Cars,Front-Wheel Drive,20 kW AC Induction,59,64.3,51.6,29.5,114,127,102,7,650
+43820,2021,Kia,Niro Electric,Niro,Small Station Wagons,Front-Wheel Drive,150 kW AC PMSM,239,259,213.6,30.0,112,123,102,9.5,700
+42634,2021,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Front-Wheel Drive,135 kW DCPM,110,116.9,101.9,31.3,108,115,100,4,700
+43664,2021,Nissan,Leaf (40 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,110 kW DCPM,149,163.2,131.3,30.4,111,123,99,8,700
+43665,2021,Nissan,Leaf (62 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,160 kW DCPM,226,245,202.2,31.3,108,118,97,11,700
+43666,2021,Nissan,Leaf SV/SL (62 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,160 kW DCPM,215,233.7,192.5,32.3,104,114,94,11,750
+43294,2021,Polestar,2,2,Midsize Cars,All-Wheel Drive,150 kW ACPM,233,241.9,222.1,36.7,92,96,88,8,800
+44721,2021,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 320 kW ACPM,215,0,0,44.1,76,76,77,10.5,1000
+44722,2021,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 320 kW ACPM,215,0,0,45,75,75,75,10.5,1000
+43684,2021,Porsche,Taycan 4S Perf Battery,Taycan,Large Cars,All-Wheel Drive,194 and 280 kW ACPM,199,197.7,201.4,42.4,79,79,80,9.5,950
+43685,2021,Porsche,Taycan 4S Perf Battery Plus,Taycan,Large Cars,All-Wheel Drive,210 and 250 kW ACPM,227,219,237.7,43.5,77,75,81,10.5,1000
+43802,2021,Porsche,Taycan Perf Battery,Taycan,Compact Cars,Rear-Wheel Drive,240 kW ACPM,200,191.0,210.7,41,79,76,84,9.5,900
+43803,2021,Porsche,Taycan Perf Battery Plus,Taycan,Compact Cars,Rear-Wheel Drive,280 kW ACPM,225,213.7,239.8,44.9,75,71,80,10.5,1000
+43910,2021,Porsche,Taycan Turbo,Taycan,Large Cars,All-Wheel Drive,TBD ACPM,212,206.7,218.4,45,73,71,75,10.5,1000
+44724,2021,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 355 kW ACPM,204,0,0,46.9,72,72,72,10.5,1050
+43911,2021,Porsche,Taycan Turbo S,Taycan,Large Cars,All-Wheel Drive,TBD ACPM,201,198.8,203.9,48.1,70,69,71,10.5,1100
+44723,2021,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,190 and 335 kW ACPM,202,0,0,46.0,73,74,73,10.5,1050
+43401,2021,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,All-Wheel Drive,98 and 195 kW AC 3-Phase,353,369.5,333.8,25.1,134,141,127,11.2,550
+43402,2021,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,All-Wheel Drive,131 and 190 kW AC 3-Phase,315,328.7,299,30.0,113,118,107,11.6,650
+43821,2021,Tesla,Model 3 Standard Range Plus RWD,Model 3,Midsize Cars,Rear-Wheel Drive,198 kW AC 3-Phase,263,277.5,234.7,23.7,142,150,133,7.8,550
+44051,2021,Tesla,Model S Long Range,Model S,Large Cars,All-Wheel Drive,179 and 186 kW AC 3-Phase,405,420,387.7,28.2,120,124,115,15,650
+43516,2021,Tesla,Model S Performance (19in Wheels),Model S,Large Cars,All-Wheel Drive,149 and 276 kW AC 3-Phase,387,398.3,373.2,30.6,110,114,106,14.7,700
+43517,2021,Tesla,Model S Performance (21in Wheels),Model S,Large Cars,All-Wheel Drive,149 and 276 kW AC 3-Phase,334,342.6,323.2,35.2,96,98,93,14.7,800
+44069,2021,Tesla,Model S Plaid (21inch wheels),Model S,Large Cars,All-Wheel Drive,250 and 250 kW AC 3-Phase,348,353.7,341,33.4,101,102,99,15,750
+43403,2021,Tesla,Model X Long Range Plus,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,180 and 189 kW AC 3-Phase,371,382.2,356.3,32.0,105,109,101,15,700
+43404,2021,Tesla,Model X Performance (20in Wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,151 and 273 kW AC 3-Phase,341,348,332.2,34.6,97,100,95,15,800
+43405,2021,Tesla,Model X Performance (22in Wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,151 and 273 kW AC 3-Phase,300,309.3,289,39.3,86,89,83,15,900
+43406,2021,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,69 and 201 kW AC 3-Phase,326,342.5,305.5,27.0,125,131,117,10,600
+43407,2021,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,133 and 179 kW AC 3-Phase,303,314.4,289,30.5,111,115,106,11.8,700
+43880,2021,Tesla,Model Y Standard Range RWD,Model Y,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,209 kW AC 3-Phase,244,261.5,222.1,26.0,129,140,119,8,600
+43557,2021,Volkswagen,ID.4 1st,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,250,266.8,230.2,35,97,104,89,7.5,800
+44725,2021,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC 3-Phase,249,0,0,34.9,97,102,90,7.5,800
+44726,2021,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC 3-Phase,240,0,0,36.3,93,98,88,7.5,800
+44052,2021,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,260,278.5,237.1,34,99,107,91,7.5,750
+43558,2021,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,250,266.8,230.2,35,97,104,89,7.5,800
+43295,2021,Volvo,XC40 AWD BEV,XC40,Small Sport Utility Vehicle 4WD,All-Wheel Drive,150 kW ACPM,208,223.6,188,42.8,79,85,72,8,950
+44782,2022,Audi,Q4 e-tron Sportback quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW Asynchron 3-Phase,241,0,0,35.6,95,100,89,9,800
+44781,2022,Audi,Q4 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW Asynchron 3-Phase,241,0,0,35.6,95,100,89,9,800
+44783,2022,Audi,RS e-tron GT,RS e-tron GT,Midsize Cars,All-Wheel Drive,335 kW Asynchron 3-Phase,232,0,0,41.8,81,79,82,10,950
+44776,2022,Audi,e-tron GT,e-tron GT,Midsize Cars,All-Wheel Drive,175 kW Asynchron 3-Phase,238,0,0,41.3,82,81,83,10,950
+44777,2022,Audi,e-tron S (20in wheels),e-tron S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,138 kW Asynchron 3-Phase,208,0,0,45.9,73,72,75,10,1050
+44778,2022,Audi,e-tron S (21/22 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,138 kW Asynchron 3-Phase,181,0,0,53.3,63,62,64,10,1200
+44779,2022,Audi,e-tron S Sportback (20 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,138 kW Asynchron 3-Phase,212,0,0,44.9,75,73,78,10,1000
+44780,2022,Audi,e-tron S Sportback (21/22 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,157 kW Asynchron 3-Phase,185,0,0,52.1,65,64,66,10,1150
+44921,2022,Audi,e-tron Sportback quattro,e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 172 kW Asynchron 3-Phase,218,0,0,44.0,77,76,78,10,1000
+44920,2022,Audi,e-tron quattro,e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 172 kW Asynchron 3-Phase,222,0,0,43.4,78,78,77,10,1000
+45131,2022,BMW,i4 M50 Gran Coupe (19 inch wheels),i4,Subcompact Cars,All-Wheel Drive,190 and 230 kW EESM,270,265.4,276.4,35.2,96,94,98,10,800
+45132,2022,BMW,i4 M50 Gran Coupe (20 inch wheels),i4,Subcompact Cars,All-Wheel Drive,190 and 230 kW EESM,227,225.2,228.3,42.3,80,79,80,10,950
+45133,2022,BMW,i4 eDrive40 Gran Coupe (18 inch wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,301,302.1,299.1,30.9,109,109,108,10,700
+45134,2022,BMW,i4 eDrive40 Gran Coupe (19 inch wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,282,284.3,279.2,34.0,99,100,98,10,750
+45135,2022,BMW,iX xDrive50 (20 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 and 230 kW EESM,324,323.9,325.1,39.0,86,86,87,12,900
+45136,2022,BMW,iX xDrive50 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 and 230 kW EESM,305,303.1,307.3,40.7,83,82,84,12,900
+45137,2022,BMW,iX xDrive50 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 and 230 kW EESM,315,316.2,313.5,39.3,86,86,85,12,900
+43954,2022,Chevrolet,Bolt EUV,Bolt EUV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,247,266.6,222.9,29.4,115,125,104,7.5,650
+43955,2022,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,259,279.8,233.4,28.1,120,131,109,7.5,650
+45318,2022,Ford,F-150 Lightning 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,358 and 358 kW AC PMSM,230,253.2,201.6,49.4,68,76,61,11.9,1100
+45317,2022,Ford,F-150 Lightning 4WD Extended Range,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,320,350.2,283.1,47.9,70,78,63,10.1,1100
+45316,2022,Ford,F-150 Lightning Platinum 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,300,326.5,267.6,50.7,66,73,60,9.3,1150
+45138,2022,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,198 and 198 kW AC PMSM,224,237.7,206.5,36.3,93,99,86,8,800
+45139,2022,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,258 and 258 kW AC PMSM,277,294.5,255.6,37.1,91,97,84,10.7,850
+45140,2022,Ford,Mustang Mach-E CAL RT 1 ER AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,258 and 258 kW AC PMSM,312,330.4,288.9,34.3,98,105,91,11.4,750
+45141,2022,Ford,Mustang Mach-E CAL RT 1 ER RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,216 kW AC PMSM,314,333,290.1,33.3,101,108,94,10.1,750
+45142,2022,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,179 and 179 kW AC PMSM,270,288.1,247.9,40.2,84,90,77,10.3,900
+45143,2022,Ford,Mustang Mach-E GT Performance,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,179 kW AC PMSM,260,278.2,237.8,41.2,82,88,75,10.1,950
+45144,2022,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,198 kW AC PMSM,247,262.9,228.5,32.6,103,110,96,8.1,750
+45145,2022,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,216 kW AC PMSM,303,321.8,279.9,34.6,97,104,90,10.9,800
+44922,2022,Hyundai,Ioniq 5 AWD (Long Range),Ioniq 5,Large Cars,All-Wheel Drive,74 and 165 kW PMSM,256,282.2,224.1,34.3,98,110,87,8.5,750
+44923,2022,Hyundai,Ioniq 5 RWD (Long Range),Ioniq 5,Large Cars,Rear-Wheel Drive,168 kW PMSM,303,343.5,253.5,30,114,132,98,8.5,700
+44924,2022,Hyundai,Ioniq 5 RWD (Standard Range),Ioniq 5,Large Cars,Rear-Wheel Drive,125 kW PMSM,220,248.9,184.7,31,110,127,94,6.3,700
+44444,2022,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC PMSM,258,0,0,28,120,132,108,9.5,650
+44925,2022,Kia,EV6 AWD (Long Range),EV6,Small Station Wagons,All-Wheel Drive,74 and 165 kW PMSM,274,299.9,242.4,31.7,105,116,94,8.4,700
+44926,2022,Kia,EV6 RWD (Long Range),EV6,Small Station Wagons,Rear-Wheel Drive,168 kW PMSM,310,349.2,262.1,29,117,134,101,8.7,650
+44927,2022,Kia,EV6 RWD (Standard Range),EV6,Small Station Wagons,Rear-Wheel Drive,125 kW PMSM,232,263,194.1,29,117,136,100,6.3,650
+44445,2022,Kia,Niro Electric,Niro,Small Station Wagons,Front-Wheel Drive,150 kW AC PMSM,239,259,213.6,30.0,112,123,102,9.5,700
+44491,2022,Lucid,Air Dream P AWD w/19 inch wheels,Air,Large Cars,All-Wheel Drive,370 and 459kW ACPM,471,474.8,466.2,29.2,116,117,114,13,650
+44492,2022,Lucid,Air Dream P AWD w/21 inch wheels,Air,Large Cars,All-Wheel Drive,370 and 459kW ACPM,451,448.6,453.2,30.5,111,110,111,13,700
+44493,2022,Lucid,Air Dream R AWD w/19 inch wheels,Air,Large Cars,All-Wheel Drive,198 and 498kW ACPM,520,520.8,520,26.9,125,126,125,13,600
+44494,2022,Lucid,Air Dream R AWD w/21 inch wheels,Air,Large Cars,All-Wheel Drive,198 and 498kW ACPM,481,478.2,485.3,29.2,116,115,117,13,650
+44495,2022,Lucid,Air G Touring AWD w/19 inch wheels,Air,Large Cars,All-Wheel Drive,178 and 433kW ACPM,516,512.1,520.5,25.7,131,130,132,13,600
+44496,2022,Lucid,Air G Touring AWD w/21 inch wheels,Air,Large Cars,All-Wheel Drive,178 and 433kW ACPM,469,466.2,472.2,27.8,121,121,122,13,650
+43953,2022,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Front-Wheel Drive,135 kW DCPM,114,122.4,103.6,30.7,110,119,100,4,700
+44784,2022,Mazda,MX-30,MX-30,Midsize Cars,Front-Wheel Drive,81 kW AC PMSM,100,105.9,91.8,36.8,92,98,85,5.3,850
+46330,2022,Mercedes-Benz,AMG EQS 4matic Plus,EQS,Large Cars,All-Wheel Drive,174 and 310 kW AC 3-Phase,277,273.9,281.3,44.0,77,76,78,12.5,1000
+46331,2022,Mercedes-Benz,EQB 300 4matic,EQB,Small Sport Utility Vehicle 4WD,All-Wheel Drive,72 and 96 kW AC 3-Phase,243,248,236,33.3,101,104,98,8.2,750
+46332,2022,Mercedes-Benz,EQB 350 4matic,EQB,Small Sport Utility Vehicle 4WD,All-Wheel Drive,72 and 143 kW AC 3-Phase,227,232.1,220.8,35,96,98,93,8.2,800
+44785,2022,Mercedes-Benz,EQS 450 Plus,EQS,Large Cars,Rear-Wheel Drive,245 kW ACPM 6-Phase,350,0,0,35,97,97,97,12.5,800
+45023,2022,Mercedes-Benz,EQS 580 4matic,EQS,Large Cars,All-Wheel Drive,135 and 255 kW AC 3-Phase,340,0,0,35.5,95,92,99,12.5,800
+44446,2022,Nissan,Leaf (40 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,110 kW DCPM,149,0,0,30.4,111,123,99,8,700
+44447,2022,Nissan,Leaf (62 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,160 kW DCPM,226,0,0,31.3,108,118,97,11,700
+44448,2022,Nissan,Leaf SV/SL (62 kW-hr battery pack),Leaf,Midsize Cars,Front-Wheel Drive,160 kW DCPM,215,0,0,32.3,104,114,94,11,750
+44449,2022,Polestar,2 Dual Motor,2,Midsize Cars,All-Wheel Drive,150 and 150kW AC PMSM,249,0,0,37.8,89,94,84,8,850
+44928,2022,Polestar,2 Single Motor,2,Midsize Cars,Front-Wheel Drive,170 kW AC PMSM,270,284.7,252.1,31.5,107,113,100,8,700
+44793,2022,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 320 kW ACPM,215,0,0,44.1,76,76,77,10.5,1000
+44794,2022,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 320 kW ACPM,215,0,0,45,75,75,75,10.5,1000
+44787,2022,Porsche,Taycan 4S Perf Battery,Taycan,Compact Cars,All-Wheel Drive,150 and 270 kW ACPM,199,0,0,42.4,79,79,80,9.5,950
+44788,2022,Porsche,Taycan 4S Perf Battery Plus,Taycan,Compact Cars,All-Wheel Drive,175 and 320 kW ACPM,227,0,0,43.5,77,75,81,10.5,1000
+45715,2022,Porsche,Taycan GTS,Taycan,Compact Cars,All-Wheel Drive,194 and 360 kW ACPM,246,247.4,244.2,40.7,83,83,82,10.5,900
+45716,2022,Porsche,Taycan GTS ST,Taycan,Compact Cars,All-Wheel Drive,194 and 360 kW ACPM,233,233.3,231.9,42.1,80,80,80,10.5,950
+44789,2022,Porsche,Taycan Perf Battery,Taycan,Compact Cars,Rear-Wheel Drive,240 kW ACPM,200,0,0,42,79,76,84,9.5,950
+44790,2022,Porsche,Taycan Perf Battery Plus,Taycan,Compact Cars,Rear-Wheel Drive,280 kW ACPM,225,0,0,44.9,75,71,80,10.5,1000
+44791,2022,Porsche,Taycan Turbo,Taycan,Compact Cars,All-Wheel Drive,170 and 335 kW ACPM,212,0,0,46,73,71,75,10.5,1050
+44795,2022,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 355 kW ACPM,204,0,0,46.9,72,72,72,10.5,1050
+44792,2022,Porsche,Taycan Turbo S,Taycan,Compact Cars,All-Wheel Drive,190 and 335 kW ACPM,201,0,0,48.1,70,69,71,10.5,1100
+44796,2022,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,190 and 335 kW ACPM,202,0,0,46.0,73,74,73,10.5,1050
+44461,2022,Rivian,R1S,R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,"162, 162, 163, 163kW AC 3-Phase",316,331.4,296.4,48.6,69,73,65,13,1100
+44462,2022,Rivian,R1T,R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,"162, 162, 163, 163kW AC 3-Phase",314,331.8,292.9,48.1,70,74,66,13,1100
+45011,2022,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,All-Wheel Drive,98 and 195 kW AC 3-Phase,358,367.5,345.4,25.8,131,134,126,11.5,600
+45012,2022,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,All-Wheel Drive,131 and 190 kW AC 3-Phase,315,328.7,299,30.0,113,118,107,10,650
+45013,2022,Tesla,Model 3 RWD,Model 3,Midsize Cars,Rear-Wheel Drive,192 kW AC 3-Phase,272,284,260.6,25.5,132,138,126,10.4,550
+45014,2022,Tesla,Model S,Model S,Large Cars,All-Wheel Drive,247 and 247 kW AC 3-Phase,405,420,387.7,28.2,120,124,115,15,650
+45015,2022,Tesla,Model S Plaid (19 inch wheels),Model S,Large Cars,All-Wheel Drive,"250, 250 and 250 kW AC 3-Phase",396,407.5,383,29.2,116,119,112,15,650
+45016,2022,Tesla,Model S Plaid (21 inch wheels),Model S,Large Cars,All-Wheel Drive,"250, 250 and 250 kW AC 3-Phase",348,0,0,33.4,101,102,99,15,750
+45020,2022,Tesla,Model X,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,243 and 248 kW AC 3-Phase,348,0,0,33.1,102,107,97,14,750
+45021,2022,Tesla,Model X Plaid (20 inch wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"230, 230 and 230 kW AC 3-Phase",333,0,0,34.4,98,103,93,14,750
+45022,2022,Tesla,Model X Plaid (22 inch wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"230, 230 and 230 kW AC 3-Phase",311,0,0,36.9,91,94,88,14,850
+45196,2022,Tesla,Model Y AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,91 and 200 kW AC 3-Phase,279,291.9,263.3,27.5,123,129,116,9.4,600
+45018,2022,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,91 and 200 kW AC 3-Phase,330,342.2,315.7,27.6,122,127,117,11.5,600
+45019,2022,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,133 and 179 kW AC 3-Phase,303,0,0,30.5,111,115,106,11.8,700
+45017,2022,Tesla,Model Y RWD,Model Y,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,209 kW AC 3-Phase,244,0,0,26.0,129,140,119,8,600
+45257,2022,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC 3-Phase,251,261.1,237.6,33.4,101,106,96,7.5,750
+45258,2022,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC 3-Phase,245,256,231.8,35.5,95,100,90,7.5,800
+45259,2022,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,275,296.1,249.2,32,107,116,98,7.5,700
+45413,2022,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,262,281.2,238.5,33,102,110,93,7.5,750
+44929,2022,Volvo,C40 Recharge twin,C40,Small Sport Utility Vehicle 4WD,All-Wheel Drive,150 and 150 kW AC PMSM,226,242.3,206.3,38.5,87,94,80,8,850
+44450,2022,Volvo,XC40 Recharge twin,XC40,Small Sport Utility Vehicle 4WD,All-Wheel Drive,150 and 150 kW AC PMSM,223,0,0,39.4,85,92,79,8,900
+45983,2023,Audi,Q4 e-tron,Q4 e-tron,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,TBD,265,0,0,32.7,103,112,94,9,750
+45989,2023,Audi,Q4 e-tron Sportback,Q4 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,242,0,0,35.6,95,100,89,9,800
+45988,2023,Audi,Q4 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,236,0,0,36.4,93,97,87,9,800
+45982,2023,Audi,RS e-tron GT,RS e-tron GT,Midsize Cars,All-Wheel Drive,TBD,232,0,0,41.8,81,79,82,10.5,950
+45981,2023,Audi,e-tron GT,e-tron GT,Midsize Cars,All-Wheel Drive,TBD,238,0,0,41.3,82,81,83,10.5,950
+45985,2023,Audi,e-tron S (20 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,208,0,0,45.9,73,72,75,10,1050
+46614,2023,Audi,e-tron S (21/22 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,138 kW Asynchron 3-Phase,181,0,0,53.3,63,62,64,10,1200
+45986,2023,Audi,e-tron S Sportback (20 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,212,0,0,44.9,75,73,78,10,1000
+46615,2023,Audi,e-tron S Sportback (21/22 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,138 and 157 kW Asynchron 3-Phase,185,0,0,52.1,65,64,66,10,1150
+45987,2023,Audi,e-tron Sportback quattro,e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,225,0,0,43.2,78,77,80,10,950
+45984,2023,Audi,e-tron quattro,e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,226,0,0,42.9,79,78,79,10,950
+45990,2023,BMW,i4 M50 Gran Coupe (19 inch wheels),i4,Subcompact Cars,All-Wheel Drive,TBD,271,0,0,35.2,96,94,98,10,800
+45991,2023,BMW,i4 M50 Gran Coupe (20 inch wheels),i4,Subcompact Cars,All-Wheel Drive,TBD,227,0,0,42.3,80,79,80,10,950
+46616,2023,BMW,i4 eDrive35 Gran Coupe (18 inch Wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,256,0,0,29.8,113,115,111,8,650
+46617,2023,BMW,i4 eDrive35 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,235,0,0,32.2,105,107,102,8,700
+45992,2023,BMW,i4 eDrive40 Gran Coupe (18 inch wheels),i4,Subcompact Cars,Rear-Wheel Drive,TBD,301,0,0,33.9,109,109,108,10,750
+46618,2023,BMW,i4 eDrive40 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,282,0,0,33.9,99,100,98,10,750
+45993,2023,BMW,i7 xDrive60 Sedan (19 inch wheels),i7,Large Cars,All-Wheel Drive,TBD,318,0,0,37.8,89,87,92,12,850
+45994,2023,BMW,i7 xDrive60 Sedan (20 inch wheels),i7,Large Cars,All-Wheel Drive,TBD,296,0,0,40.6,83,81,85,12,900
+45995,2023,BMW,i7 xDrive60 Sedan (21 inch wheels),i7,Large Cars,All-Wheel Drive,TBD,308,0,0,38.8,87,85,89,12,850
+45326,2023,BMW,iX M60 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 and 360 kW EESM,288,282.3,296.1,43.5,77,76,80,12,1000
+45327,2023,BMW,iX M60 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 and 360 kW EESM,274,268.3,281.1,43.0,78,77,80,12,950
+45996,2023,BMW,iX xDrive50 (20 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,324,0,0,39.0,86,86,87,12,900
+45997,2023,BMW,iX xDrive50 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,305,0,0,40.7,83,82,84,12,900
+45998,2023,BMW,iX xDrive50 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,315,0,0,39.3,86,86,85,12,900
+45749,2023,Cadillac,LYRIQ,LYRIQ,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,255 kW ACPM,312,0,0,37.7,89,97,82,6.5,850
+46619,2023,Cadillac,LYRIQ AWD,LYRIQ,Small Sport Utility Vehicle 4WD,All-Wheel Drive,155 and 220 kW ACPM,307,0,0,38.0,89,96,81,10.7,850
+45750,2023,Chevrolet,Bolt EUV,Bolt EUV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,247,0,0,29.4,115,125,104,7.5,650
+45751,2023,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Front-Wheel Drive,150 kW ACPM,259,0,0,28.1,120,131,109,7.5,650
+46984,2023,Fisker,Ocean Extreme One,Ocean,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,207 and 207  kW AC Induction,360,0,0,36.8,92,99,84,,850
+46329,2023,Ford,F-150 Lightning 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,358 and 358 kW AC PMSM,240,0,0,49.4,68,76,61,11.9,1100
+46327,2023,Ford,F-150 Lightning 4WD Extended Range,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,320,350.2,283.1,47.9,70,78,63,10.1,1100
+46328,2023,Ford,F-150 Lightning Platinum 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,300,326.5,267.6,50.7,66,73,60,9.3,1150
+46514,2023,Ford,MUSTANG MACH-E CAL RT 1 ER AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,258 and 258 kW AC PMSM,312,330.4,288.9,34.3,98,105,91,10.1,750
+46512,2023,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,198 and 198 kW AC PMSM,224,237.7,206.5,36.3,93,99,86,8,800
+46513,2023,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,258 and 258 kW AC PMSM,290,306.6,268.6,36.8,92,97,85,10,850
+46515,2023,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,179 and 179 kW AC PMSM,270,288.1,247.9,40.2,84,90,77,10.3,900
+46516,2023,Ford,Mustang Mach-E GT Performance,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,179 and 179 kW AC PMSM,260,277.6,238.5,41,82,90,77,10.1,900
+46517,2023,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,198 kW AC PMSM,247,262.9,228.5,32.7,103,110,96,8.1,750
+46518,2023,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,216 kW AC PMSM,310,328.3,287.6,34.0,99,105,92,10.2,750
+46985,2023,Ford,Mustang Mach-E RWD LFP,Mustang Mach-E,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,198 kW ACPM,250,0,0,33.3,101,107,95,7.4,750
+45999,2023,Genesis,Electrified G80,G80,Midsize Cars,All-Wheel Drive,TBD,282,0,0,33.5,97,105,89,9,750
+45328,2023,Genesis,GV60 ADVANCE,GV60,Large Cars,All-Wheel Drive,74 and 160 kW PMSM,248,267.3,223.9,35.5,95,103,86,7.2,800
+45329,2023,Genesis,GV60 PERFORMANCE,GV60,Large Cars,All-Wheel Drive,160 and 160 kW PMSM,235,252.7,213.3,36.8,90,97,82,7.2,850
+46620,2023,Hyundai,Ioniq 6 Long range AWD (18 inch Wheels),Ioniq 6,Midsize Cars,All-Wheel Drive,74 and 165 kW PMSM,316,0,0,28,121,130,111,7.5,650
+46621,2023,Hyundai,Ioniq 6 Long range AWD (20 inch Wheels),Ioniq 6,Midsize Cars,All-Wheel Drive,74 and 165 kW PMSM,270,0,0,32.5,103,111,94,7.5,750
+46622,2023,Hyundai,Ioniq 6 Long range RWD (18 inch Wheels),Ioniq 6,Midsize Cars,Rear-Wheel Drive,168 kW PMSM,361,0,0,23.6,140,153,127,7.5,550
+46623,2023,Hyundai,Ioniq 6 Long range RWD (20 inch Wheels),Ioniq 6,Midsize Cars,Rear-Wheel Drive,168 kW PMSM,305,0,0,29,117,129,105,7.5,650
+46624,2023,Hyundai,Ioniq 6 Standard Range RWD,Ioniq 6,Midsize Cars,Rear-Wheel Drive,111 kW PMSM,240,0,0,25,135,151,120,6.1,550
+46000,2023,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,TBD,258,0,0,27.5,120,134,106,9.5,600
+46001,2023,Jaguar,I-Pace EV400 (20 inch tires),I-Pace,Small Sport Utility Vehicle 4WD,4-Wheel Drive,TBD,246,0,0,39.5,85,89,82,13,900
+46002,2023,Jaguar,I-Pace EV400 (22 inch tires),I-Pace,Small Sport Utility Vehicle 4WD,4-Wheel Drive,TBD,217,0,0,44.6,76,79,72,13,1000
+46003,2023,Kia,EV6 AWD GT,EV6,Small Station Wagons,All-Wheel Drive,TBD,206,0,0,42.4,79,85,74,8.9,950
+46004,2023,Kia,EV6 Long Range AWD (19 inch tires),EV6,Small Station Wagons,All-Wheel Drive,TBD,282,0,0,31.1,109,120,98,8.4,700
+46005,2023,Kia,EV6 Long Range AWD (20 inch tires),EV6,Small Station Wagons,All-Wheel Drive,TBD,252,0,0,34.2,96,106,86,8.4,750
+46006,2023,Kia,EV6 Long Range RWD,EV6,Small Station Wagons,Rear-Wheel Drive,TBD,310,0,0,28.0,117,134,101,8.7,650
+46007,2023,Kia,EV6 Standard Range RWD,EV6,Small Station Wagons,Rear-Wheel Drive,TBD,232,0,0,28.3,117,136,100,6.3,650
+46008,2023,Kia,Niro Electric,Niro,Small Station Wagons,Front-Wheel Drive,TBD,253,0,0,29.3,113,126,101,7.5,650
+46986,2023,Lexus,RZ 450e AWD (18 inch Wheels),RZ,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC Synchronous,220,236.4,200,32,107,115,98,10,700
+46987,2023,Lexus,RZ 450e AWD (20 inch Wheels),RZ,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC Synchronous,196,210.9,177.8,36,95,102,87,10,800
+46519,2023,Lordstown,Endurance,Endurance,Standard Pickup Trucks 4WD,4-Wheel Drive,"96, 96, 96 and 96 kW AC PMSM",174,177.4,168.7,70,48,49,46,19,1600
+46303,2023,Lucid,Air G Touring XR AWD with 19 inch wheels,Air,Large Cars,All-Wheel Drive,370 and 459kW ACPM,516,0,0,25.7,131,130,132,13,600
+46304,2023,Lucid,Air G Touring XR AWD with 20 inch wheels,Air,Large Cars,All-Wheel Drive,370 and 370kW ACPM,469,0,0,27.8,121,121,122,13,650
+46305,2023,Lucid,Air G Touring XR AWD with 21 inch wheels,Air,Large Cars,All-Wheel Drive,TBD,469,0,0,27.8,121,121,122,13,650
+46306,2023,Lucid,Air GT P AWD with 21 inch wheels,Air,Large Cars,All-Wheel Drive,TBD,446,0,0,30.5,111,110,111,13,700
+46307,2023,Lucid,Air Pure AWD with 19 inch wheels,Air,Large Cars,All-Wheel Drive,TBD,410,0,0,24.1,140,141,140,10,550
+46308,2023,Lucid,Air Pure AWD with 20 inch wheels,Air,Large Cars,All-Wheel Drive,TBD,384,0,0,27.9,121,121,120,10,650
+46309,2023,Lucid,Air Touring AWD with 19 inch wheels,Air,Large Cars,All-Wheel Drive,TBD,425,0,0,24.1,140,141,140,10,550
+46310,2023,Lucid,Air Touring AWD with 20 inch wheels,Air,Large Cars,All-Wheel Drive,TBD,384,0,0,27.9,121,121,120,10,650
+46311,2023,Lucid,Air Touring AWD with 21 inch wheels,Air,Large Cars,All-Wheel Drive,TBD,384,0,0,27.9,121,121,120,10,650
+45330,2023,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Front-Wheel Drive,135 kW DCPM,114,122.4,103.6,30.7,110,119,100,4,700
+46988,2023,Mazda,MX-30,MX-30,Midsize Cars,Front-Wheel Drive,81 kW AC PMSM,100,0,0,36.8,92,98,85,5.3,850
+46009,2023,Mercedes-Benz,EQS 450 4matic,EQS,Large Cars,All-Wheel Drive,TBD,340,0,0,31.0,103,101,105,12.5,700
+46010,2023,Mercedes-Benz,EQS 450 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,285,0,0,42.6,78,79,77,12.8,950
+46011,2023,Mercedes-Benz,EQS 450 Plus (SUV),EQS,Standard Sport Utility Vehicle 2WD,Rear-Wheel Drive,TBD,305,0,0,39.1,85,87,83,12.8,900
+46012,2023,Mercedes-Benz,EQS 580 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,285,0,0,42.1,77,79,74,12.8,950
+46989,2023,Nissan,ARIYA ENG Plus/EVO Plus e-4ORCE 87kWh,ARIYA,Small Station Wagons,All-Wheel Drive,160 and 160 AC 3-phase,272,0,0,36.6,92,97,86,13,800
+46013,2023,Nissan,ARIYA ENGAGE FWD 63kWh,ARIYA,Small Station Wagons,Front-Wheel Drive,TBD,216,0,0,33.3,101,109,94,10,750
+46990,2023,Nissan,ARIYA ENGAGE e-4ORCE 63kWh,ARIYA,Small Station Wagons,All-Wheel Drive,160 and 160 AC 3-phase,205,0,0,35.3,95,101,89,10,800
+46014,2023,Nissan,ARIYA EVO Plus/EMP Plus/PRM FWD 87kWh,ARIYA,Small Station Wagons,Front-Wheel Drive,TBD,289,0,0,34.4,98,105,91,14,750
+46991,2023,Nissan,ARIYA PLAT Plus e-4ORCE 87kWh 19,ARIYA,Small Station Wagons,All-Wheel Drive,160 and 160 AC 3-phase,267,0,0,37.4,90,93,87,14,850
+46992,2023,Nissan,ARIYA PLAT Plus e-4ORCE 87kWh 20,ARIYA,Small Station Wagons,All-Wheel Drive,160 and 160 AC 3-phase,257,0,0,38.8,87,89,84,14,850
+46015,2023,Nissan,ARIYA VENTURE Plus FWD 87kWh,ARIYA,Small Station Wagons,Front-Wheel Drive,TBD,304,0,0,32.7,103,111,95,14,750
+46016,2023,Nissan,LEAF,LEAF,Midsize Cars,Front-Wheel Drive,TBD,149,0,0,30.4,111,123,99,8,700
+46017,2023,Nissan,LEAF SV,LEAF,Midsize Cars,Front-Wheel Drive,TBD,212,0,0,30.8,109,121,98,11,700
+45752,2023,Polestar,2 BST edition,2,Midsize Cars,All-Wheel Drive,150 and 150 kW ACPMSM,247,0,0,35.6,95,98,91,8,800
+45753,2023,Polestar,2 Dual Motor,2,Midsize Cars,All-Wheel Drive,150 and 150 kW ACPMSM,260,0,0,33.6,100,105,96,8,750
+45754,2023,Polestar,2 Dual Motor Perf Pack,2,Midsize Cars,All-Wheel Drive,175 and 175 kW ACPMSM,260,0,0,33.6,100,105,96,8,750
+45755,2023,Polestar,2 Single Motor,2,Midsize Cars,Front-Wheel Drive,170 kW ACPMSM,270,0,0,31.5,107,113,100,8,700
+46018,2023,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 320 kW ACPM,235,0,0,42.0,80,80,80,10.5,950
+46019,2023,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 320 kW ACPM,230,0,0,42.8,78,78,78,10.5,950
+46020,2023,Porsche,Taycan 4S Perf Battery Plus,Taycan,Compact Cars,All-Wheel Drive,175 and 320 kW ACPM,235,0,0,42.3,80,79,81,10.5,950
+46021,2023,Porsche,Taycan 4S Performance Battery,Taycan,Compact Cars,All-Wheel Drive,150 and 270 kW ACPM,206,0,0,40.5,82,82,82,9.5,900
+46022,2023,Porsche,Taycan GTS,Taycan,Compact Cars,All-Wheel Drive,175 and 335 kW ACPM,246,0,0,40.7,83,83,82,10.5,900
+46023,2023,Porsche,Taycan GTS Sport Turismo,Taycan,Compact Cars,All-Wheel Drive,175 and 335 kW ACPM,233,0,0,42.1,80,80,80,10.5,950
+46024,2023,Porsche,Taycan Perf Battery Plus,Taycan,Compact Cars,Rear-Wheel Drive,280 kW ACPM,242,0,0,41.2,82,78,88,10.5,950
+46025,2023,Porsche,Taycan Performance Battery,Taycan,Compact Cars,Rear-Wheel Drive,240 kW ACPM,208,0,0,40.7,83,79,88,9.5,900
+46026,2023,Porsche,Taycan Turbo,Taycan,Compact Cars,All-Wheel Drive,175 and 335 kW ACPM,238,0,0,41.8,81,81,80,10.5,950
+46027,2023,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,175 and 335 kW ACPM,233,0,0,41.6,79,80,78,10.5,950
+46028,2023,Porsche,Taycan Turbo S,Taycan,Compact Cars,All-Wheel Drive,190 and 335 kW ACPM,222,0,0,44.5,75,76,74,10.5,1000
+46029,2023,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,190 and 335 kW ACPM,222,0,0,44.5,75,76,74,10.5,1000
+46315,2023,Rivian,R1S (20 inch wheels),R1S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"162, 162, 163, 163kW AC 3-Phase",289,0,0,52.4,64,69,60,13,1200
+46316,2023,Rivian,R1S (21 inch wheels),R1S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"162, 162, 163, 163kW AC 3-Phase",321,0,0,47.4,71,75,66,13,1050
+46317,2023,Rivian,R1S (22 inch wheels),R1S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"162, 162, 163, 163kW AC 3-Phase",303,0,0,49.4,68,73,63,13,1100
+46993,2023,Rivian,R1S 20 inch All-Terrain,R1S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"162, 162, 163, 163 kW AC 3-Phase",274,284.9,261.1,53.7,63,65,60,13,1200
+46994,2023,Rivian,R1S 20 inch All-Terrain Dual Large,R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 kW ACPM,307,0,0,49.2,68,72,64,13,1100
+46995,2023,Rivian,R1S 20 inch All-Terrain Performance Dual Large,R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 kW ACPM,307,0,0,49.2,68,72,64,13,1100
+46996,2023,Rivian,R1S 21 inch Dual Large,R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,418 kW ACPM,352,0,0,43.2,78,82,74,13,950
+46997,2023,Rivian,R1S 21 inch Performance Dual Large,R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,496 kW ACPM,352,0,0,43.2,78,82,74,13,950
+46998,2023,Rivian,R1S 22 inch Dual Large,R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,418 kW ACPM,341,0,0,44.7,75,80,71,13,1000
+46999,2023,Rivian,R1S 22 inch Performance Dual Large,R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,496 kW ACPM,341,0,0,44.7,75,80,71,13,1000
+46312,2023,Rivian,R1T (20 inch wheels),R1T,Standard Pickup Trucks 4WD,All-Wheel Drive,"162, 162, 163, 163kW AC 3-Phase",289,0,0,52.4,64,69,60,13,1200
+46313,2023,Rivian,R1T (21 inch wheels),R1T,Standard Pickup Trucks 4WD,All-Wheel Drive,"162, 162, 163, 163kW AC 3-Phase",328,0,0,46.1,73,76,69,13,1050
+46314,2023,Rivian,R1T (22 inch wheels),R1T,Standard Pickup Trucks 4WD,All-Wheel Drive,"162, 162, 163, 163kW AC 3-Phase",303,0,0,49.4,68,73,63,13,1100
+47000,2023,Rivian,R1T 21 inch Dual Large,R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,418 kW ACPM,352,0,0,43.2,78,82,74,13,950
+47001,2023,Rivian,R1T 21 inch Performance Dual Large,R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,496 kW ACPM,352,0,0,43.2,78,82,74,13,950
+47002,2023,Rivian,R1T 22 inch Dual Large,R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,418 kW ACPM,341,0,0,44.5,76,80,71,13,1000
+47003,2023,Rivian,R1T 22 inch Performance Dual Large,R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,496 kW ACPM,341,0,0,44.5,76,80,71,13,1000
+46030,2023,Subaru,Solterra AWD,Solterra,Small Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,228,0,0,30.9,104,114,94,11,700
+46031,2023,Subaru,Solterra Limited/Touring AWD,Solterra,Small Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,222,0,0,32.1,102,111,93,11,700
+46204,2023,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,All-Wheel Drive,98 and 195 kW AC 3-Phase,358,367.5,345.4,25.8,131,134,126,11.5,600
+46205,2023,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,All-Wheel Drive,131 and 190 kW AC 3-Phase,315,328.7,299,30.0,113,118,107,10,650
+46206,2023,Tesla,Model 3 RWD,Model 3,Midsize Cars,Rear-Wheel Drive,192 kW AC 3-Phase,272,284,260.6,25.5,132,138,126,10.4,550
+46207,2023,Tesla,Model S,Model S,Large Cars,All-Wheel Drive,247 and 247 kW AC 3-Phase,405,420,387.7,28.2,120,124,115,15,650
+46208,2023,Tesla,Model X,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,243 and 248 kW AC 3-Phase,348,0,0,33.1,102,107,97,14,750
+46209,2023,Tesla,Model X Plaid (20 inch wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"230, 230 and 230 kW AC 3-Phase",333,0,0,34.4,98,103,93,14,750
+46210,2023,Tesla,Model X Plaid (22 inch wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"230, 230 and 230 kW AC 3-Phase",311,0,0,36.9,91,94,88,14,850
+46211,2023,Tesla,Model Y AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,91 and 200 kW AC 3-Phase,279,291.9,263.3,27.5,123,129,116,9.4,600
+46212,2023,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,91 and 200 kW AC 3-Phase,330,342.2,315.7,27.6,122,127,117,11.5,600
+46213,2023,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,133 and 179 kW AC 3-Phase,303,0,0,30.5,111,115,106,11.8,700
+45756,2023,Toyota,bZ4X,bZ4X,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC Synchronous,252,0,0,28.3,119,131,107,11,650
+45758,2023,Toyota,bZ4X AWD,bZ4X,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC Synchronous,228,0,0,32,104,114,94,11,700
+45757,2023,Toyota,bZ4X LIMITED,bZ4X,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC Synchronous,242,0,0,30,114,125,103,11,700
+45759,2023,Toyota,bZ4X LIMITED AWD,bZ4X,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC Synchronous,222,0,0,33,102,112,92,11,750
+47004,2023,Vinfast,VF 8 Eco,VF 8,Special Purpose Vehicle 4WD,All-Wheel Drive,130 and 130 kW ACPM 3-Phase,207,212.1,201.6,38.6,87,89,85,12,850
+47005,2023,Vinfast,VF 8 Plus,VF 8,Special Purpose Vehicle 4WD,All-Wheel Drive,150 and 150 kW ACPM 3-Phase,191,196.7,184.8,42.0,80,82,78,12,950
+46032,2023,Volkswagen,ID.4,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,209,0,0,31.5,107,115,99,6,700
+46033,2023,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,255,0,0,34.2,99,104,93,7.5,750
+46034,2023,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,All-Wheel Drive,TBD,255,0,0,34.2,99,104,93,7.5,750
+46035,2023,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,275,0,0,31.5,107,115,98,7.5,700
+46036,2023,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,275,0,0,31.5,107,115,98,7.5,700
+46037,2023,Volkswagen,ID.4 S,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW AC 3-Phase,209,0,0,31.5,107,115,99,6,700
+45760,2023,Volvo,C40 Recharge twin,C40,Small Sport Utility Vehicle 4WD,All-Wheel Drive,175 and 175 kW ACPMSM,226,0,0,38.5,87,94,80,8,850
+45761,2023,Volvo,XC40 Recharge twin,XC40,Small Sport Utility Vehicle 4WD,All-Wheel Drive,150 and 150 kW ACPMSM,223,0,0,39.4,85,92,79,8,900
+47808,2024,Acura,ZDX AWD,ZDX,Standard Sport Utility Vehicle 2WD,All-Wheel Drive,155 and 200 kW ACPM,304,325,278,38.6,87,94,80,11,850
+48781,2024,Acura,ZDX AWD Type S,ZDX,Standard Sport Utility Vehicle 2WD,All-Wheel Drive,155 and 220 kW ACPM,278,292,260,43.0,78,83,74,11,950
+47809,2024,Acura,ZDX RWD,ZDX,Standard Sport Utility Vehicle 2WD,Rear-Wheel Drive,255 kW ACPM,313,333,289,37.4,90,96,83,11,850
+46910,2024,Audi,Q4 40 e-tron,Q4 e-tron,Standard Sport Utility Vehicle 2WD,Rear-Wheel Drive,150 kW PMSM 3-Phase,265,285,240,32.7,103,112,94,9,750
+46911,2024,Audi,Q4 50 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,80 kW Asynchron 3-Phase,236,247,222,36.4,93,97,87,9,800
+47810,2024,Audi,Q4 55 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW Asynchron 3-Phase,258,275,237,33.7,100,107,92,12,750
+46912,2024,Audi,Q4 Sportback 50 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,80 kW Asynchron 3-Phase,242,254,227,35.6,95,100,89,9,800
+47811,2024,Audi,Q4 Sportback 55 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW Asynchron 3-Phase,258,275,237,33.7,100,107,92,12,750
+47440,2024,Audi,Q8 Sportback e-tron quattro,Q8 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 172 kW Asynchron 3-Phase,296,287,307,38.9,87,84,90,16,900
+46914,2024,Audi,Q8 Sportback e-tron ultra quattro,Q8 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,172 kW Asynchron 3-Phase,300,292,310,39.2,86,84,89,16,900
+46913,2024,Audi,Q8 e-tron quattro,Q8 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 kW Asynchron 3-Phase,285,281,290,41.4,81,80,83,16,950
+46909,2024,Audi,RS e-tron GT,RS e-tron GT,Midsize Cars,All-Wheel Drive,175 kW PMSM 3-Phase,249,249,249,39.7,85,85,85,10.5,900
+47443,2024,Audi,SQ8 Sportback e-tron (20 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,172 kW Asynchron 3-Phase,253,247,260,46.1,73,72,75,16,1050
+47444,2024,Audi,SQ8 Sportback e-tron (21/22 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,172 kW Asynchron 3-Phase,218,216,220,53.9,63,62,63,16,1200
+47441,2024,Audi,SQ8 e-tron (20 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,172 kW Asynchron 3-Phase,253,247,260,46.1,73,72,75,16,1050
+47442,2024,Audi,SQ8 e-tron (21/22 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,172 kW Asynchron 3-Phase,218,216,220,53.9,63,62,63,16,1200
+46908,2024,Audi,e-tron GT,e-tron GT,Midsize Cars,All-Wheel Drive,175 kW PMSM 3-Phase,249,249,249,39.7,85,85,85,10.5,900
+46915,2024,BMW,i4 M50 Gran Coupe (19 inch wheels),i4,Subcompact Cars,4-Wheel Drive,230 kW EESM,269,264,275,35.4,95,94,98,8,800
+46916,2024,BMW,i4 M50 Gran Coupe (20 inch wheels),i4,Subcompact Cars,4-Wheel Drive,230 kW EESM,227,226,229,42.3,80,79,80,8,950
+46919,2024,BMW,i4 eDrive35 Gran Coupe (18 inch Wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,276,279,272,28.0,120,122,119,7,650
+46920,2024,BMW,i4 eDrive35 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,252,256,247,30.8,110,111,107,7,700
+46921,2024,BMW,i4 eDrive40 Gran Coupe (18 inch Wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,301,302,299,30.9,109,109,108,8,700
+46922,2024,BMW,i4 eDrive40 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Rear-Wheel Drive,250 kW EESM,283,285,280,33.9,100,100,99,8,750
+46917,2024,BMW,i4 xDrive40 Gran Coupe (18 inch Wheels),i4,Subcompact Cars,4-Wheel Drive,230 kW EESM,307,303,312,31.0,109,107,111,8,700
+46918,2024,BMW,i4 xDrive40 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,4-Wheel Drive,190 kW EESM,279,276,283,34.1,99,98,100,8,750
+46926,2024,BMW,i5 M60 xDrive Sedan (19 inch Wheels),i5,Compact Cars,4-Wheel Drive,190 kW EESM,256,252,260,37.0,91,90,93,8,850
+46927,2024,BMW,i5 M60 xDrive Sedan (20 inch Wheels),i5,Compact Cars,4-Wheel Drive,190 kW EESM,248,247,249,37.7,89,89,90,8,850
+46928,2024,BMW,i5 M60 xDrive Sedan (21 inch Wheels),i5,Compact Cars,4-Wheel Drive,190 kW EESM,240,238,242,39.6,85,85,86,8,900
+46923,2024,BMW,i5 eDrive40 Sedan (19 inch Wheels),i5,Compact Cars,Rear-Wheel Drive,250 kW EESM,295,294,296,32.2,105,104,105,8,700
+46924,2024,BMW,i5 eDrive40 Sedan (20 inch Wheels),i5,Compact Cars,Rear-Wheel Drive,250 kW EESM,278,280,276,34.2,99,99,98,8,750
+46925,2024,BMW,i5 eDrive40 Sedan (21 inch Wheels),i5,Compact Cars,Rear-Wheel Drive,250 kW EESM,270,274,265,35.3,96,97,94,8,800
+46932,2024,BMW,i7 M70 xDrive Sedan (20 inch Wheels),i7,Large Cars,All-Wheel Drive,360 kW EESM,274,264,287,44.0,77,74,80,11,1000
+46933,2024,BMW,i7 M70 xDrive Sedan (21 inch Wheels),i7,Large Cars,All-Wheel Drive,190 kW EESM,291,281,303,41.5,81,79,85,11,950
+46929,2024,BMW,i7 eDrive50 Sedan (19 inch Wheels),i7,Large Cars,Rear-Wheel Drive,335 kW EESM,321,307,338,37.4,90,87,95,11,850
+46930,2024,BMW,i7 eDrive50 Sedan (20 inch Wheels),i7,Large Cars,Rear-Wheel Drive,335 kW EESM,301,290,315,39.0,86,83,90,11,900
+46931,2024,BMW,i7 eDrive50 Sedan (21 inch Wheels),i7,Large Cars,Rear-Wheel Drive,335 kW EESM,311,301,323,38.1,88,86,92,11,850
+46934,2024,BMW,i7 xDrive60 Sedan (19 inch wheels),i7,Large Cars,4-Wheel Drive,190 kW EESM,317,308,328,37.6,90,87,93,11,850
+46935,2024,BMW,i7 xDrive60 Sedan (20 inch wheels),i7,Large Cars,4-Wheel Drive,190 kW EESM,298,290,308,40.2,84,82,87,11,900
+46936,2024,BMW,i7 xDrive60 Sedan (21 inch wheels),i7,Large Cars,4-Wheel Drive,190 kW EESM,307,300,316,38.3,88,86,91,11,850
+46937,2024,BMW,iX M60 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,360 kW EESM,296,290,303,42.3,80,78,82,11,950
+46938,2024,BMW,iX M60 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 kW EESM,296,290,303,42.3,80,78,82,11,950
+46939,2024,BMW,iX xDrive40 (20 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 kW EESM,217,219,214,39.3,86,87,85,8,900
+46940,2024,BMW,iX xDrive40 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 kW EESM,217,219,214,39.3,86,87,85,8,900
+46941,2024,BMW,iX xDrive40 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,230 kW EESM,217,219,214,39.3,86,87,85,8,900
+46942,2024,BMW,iX xDrive50 (20 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 kW EESM,307,307,307,40.8,83,83,82,11,900
+46943,2024,BMW,iX xDrive50 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,190 kW EESM,307,307,307,40.8,83,83,82,11,900
+46944,2024,BMW,iX xDrive50 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,230 kW EESM,307,307,307,40.8,83,83,82,11,900
+48469,2024,Bugatti Rimac,Nevera,Nevera,Two Seaters,4-Wheel Drive,226 kW AC Induction,204,201,208,63.3,53,52,54,17.6,1400
+46945,2024,Cadillac,LYRIQ,LYRIQ,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,255 kW ACPM,314,334,290,38.1,88,95,82,6.5,850
+47812,2024,Cadillac,LYRIQ AWD,LYRIQ,Small Sport Utility Vehicle 4WD,All-Wheel Drive,155 kW ACPM,307,330,279,38.0,89,96,81,6.7,850
+47445,2024,Chevrolet,Blazer EV AWD,Blazer,Small Sport Utility Vehicle 4WD,All-Wheel Drive,67 and 67 kW AC Induction,279,299,254,35.2,96,103,88,9.5,800
+47813,2024,Chevrolet,Blazer EV RWD,Blazer,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,255 kW ACPM,324,348,295,36.6,92,99,84,11,800
+47815,2024,Chevrolet,Equinox EV AWD,Equinox,Small Sport Utility Vehicle 4WD,All-Wheel Drive,67 and 180 kW AC Induction,285,300,267,35.1,96,101,90,9.5,800
+47814,2024,Chevrolet,Equinox EV FWD,Equinox,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,180 kW ACPM,319,342,291,31.1,108,117,99,9.4,700
+46946,2024,Chevrolet,Silverado EV,Silverado,Standard Pickup Trucks 4WD,All-Wheel Drive,191 kW ACPM,450,477,417,53.4,63,67,59,12.7,1200
+47446,2024,Chevrolet,Silverado EV,Silverado,Standard Pickup Trucks 4WD,All-Wheel Drive,189 and 189 kW ACPM,393,419,361,50.5,67,72,62,11,1150
+48782,2024,Dodge,Charger 2-Dr Daytona R/T AWD 18in,Charger,Large Cars,All-Wheel Drive,250 and 250 kW DCPM,274,293,251,39,87,92,81,9.9,900
+48783,2024,Dodge,Charger 2-Dr Daytona R/T AWD 20in Goodyear,Charger,Large Cars,All-Wheel Drive,250 and 250 kW DCPM,268,286,246,40,85,90,79,9.9,900
+48784,2024,Dodge,Charger 2-Dr Daytona R/T AWD 20in Nexen,Charger,Large Cars,All-Wheel Drive,250 and 250 kW DCPM,308,326,286,34.5,98,104,91,9.9,800
+48785,2024,Dodge,Charger 2-Dr Daytona Scat Pack Track Pack AWD,Charger,Large Cars,All-Wheel Drive,250 and 250 kW DCPM,216,228,201,48,70,74,66,9.9,1100
+48786,2024,Dodge,Charger 2-Dr Daytona Scat Pack Track Pack AWD A/S,Charger,Large Cars,All-Wheel Drive,250 and 250 kW DCPM,241,254,225,43.4,78,82,73,9.9,1000
+47816,2024,Fiat,500e,500e,Minicompact Cars,Front-Wheel Drive,87 kW DCPM,149,162,133,29.2,116,127,104,6.2,650
+47817,2024,Fiat,500e All Season,500e,Minicompact Cars,Front-Wheel Drive,87 kW DCPM,141,153,127,30.5,110,121,100,6.2,700
+48470,2024,Fisker,Ocean Sport 20in,Ocean,Standard Sport Utility Vehicle 2WD,Front-Wheel Drive,207 kW AC PMSM,231,257,200,36.6,92,104,81,12,800
+48471,2024,Fisker,Ocean Sport 22in,Ocean,Standard Sport Utility Vehicle 2WD,Front-Wheel Drive,207 kW AC PMSM,194,202,184,42.7,79,82,75,12,950
+47821,2024,Ford,F-150 Lightning 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,358 and 358 kW AC PMSM,240,252,226,49.4,68,76,61,11.9,1100
+47818,2024,Ford,F-150 Lightning 4WD Extended Range,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,320,335,302,47.9,70,78,63,14.6,1100
+47820,2024,Ford,F-150 Lightning PRO 4WD Extended Range,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,320,335,302,47.9,70,78,63,10.1,1100
+47819,2024,Ford,F-150 Lightning Platinum 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,300,313,285,50.7,66,73,60,14.6,1150
+47824,2024,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,198 and 198 kW AC PMSM,230,234,225,36.9,91,95,88,7.5,850
+47825,2024,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,78 and 210 kW AC PMSM,300,306,293,34.2,99,103,94,10,750
+47826,2024,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,280,287,272,37.4,90,95,85,9.9,850
+47822,2024,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,197 kW AC PMSM,250,254,245,32.9,102,106,98,7.1,750
+47823,2024,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,216 kW AC PMSM,320,327,311,31.8,106,111,100,10.1,700
+47827,2024,Ford,Mustang Mach-E Rally,Mustang Mach-E,Small Sport Utility Vehicle 4WD,All-Wheel Drive,210 and 210 kW AC PMSM,265,271,258,39.4,86,90,81,10.2,900
+46951,2024,GMC,Hummer EV Pickup,Hummer EV,Standard Pickup Trucks 4WD,All-Wheel Drive,214 kW PMSM,314,342,279,63.4,53,59,48,10.5,1450
+48787,2024,GMC,Hummer EV Pickup 2M20,Hummer EV,Standard Pickup Trucks 4WD,All-Wheel Drive,214 and 214 kW ACPM,311,343,272,65,52,58,46,10.5,1450
+46952,2024,GMC,Hummer EV Pickup MT Tires,Hummer EV,Standard Pickup Trucks 4WD,All-Wheel Drive,214 kW PMSM,298,325,265,63.0,50,55,45,10.5,1400
+48788,2024,GMC,Hummer EV Pickup MT Tires 2M20,Hummer EV,Standard Pickup Trucks 4WD,All-Wheel Drive,214 and 214 kW ACPM,279,301,252,71.7,47,51,43,10.5,1600
+46953,2024,GMC,Hummer EV SUV,Hummer EV,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,214 kW PMSM,314,342,279,63.4,53,59,48,10.5,1450
+48789,2024,GMC,Hummer EV SUV 2M20,Hummer EV,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,214 and 214 kW ACPM,303,331,269,66.0,51,56,46,10.5,1500
+46954,2024,GMC,Hummer EV SUV MT Tires,Hummer EV,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,214 kW PMSM,298,325,265,63.0,50,55,45,10.5,1400
+48790,2024,GMC,Hummer EV SUV MT Tires 2M20,Hummer EV,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,214 and 214 kW ACPM,279,301,252,71.7,47,51,43,10.5,1600
+47447,2024,Genesis,Electrified G80,G80,Midsize Cars,All-Wheel Drive,136 and 136 kW PMSM,282,304,256,35,97,105,89,9,800
+46947,2024,Genesis,Electrified GV70,GV70,Small Sport Utility Vehicle 4WD,All-Wheel Drive,160 kW PMSM,236,253,215,37.2,91,98,83,7.9,850
+46948,2024,Genesis,GV60 Advanced (19 inch Wheels),GV60,Small Sport Utility Vehicle 4WD,All-Wheel Drive,74 kW PMSM,264,288,234,34,100,110,90,7.2,750
+46949,2024,Genesis,GV60 Advanced (20 inch Wheels),GV60,Small Sport Utility Vehicle 4WD,All-Wheel Drive,160 kW PMSM,248,268,224,35.5,95,103,86,7.2,800
+46950,2024,Genesis,GV60 PERFORMANCE,GV60,Small Sport Utility Vehicle 4WD,All-Wheel Drive,160 kW PMSM,235,253,213,37,90,97,82,7.2,850
+47448,2024,Genesis,GV60 Standard,GV60,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,168 kW PMSM,294,324,257,30,112,125,99,7.2,700
+47829,2024,Honda,Prologue AWD Elite,Prologue,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,67 and 180 kW ACPM,273,293,248,36.8,92,99,84,9.5,850
+47830,2024,Honda,Prologue AWD Touring,Prologue,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,67 and 180 kW ACPM,281,299,259,35.5,95,101,88,9.5,800
+47828,2024,Honda,Prologue FWD,Prologue,Standard Sport Utility Vehicle 2WD,Front-Wheel Drive,212 kW ACPM,296,318,269,34.0,99,107,91,9.5,750
+46962,2024,Hyundai,Ioniq 5 Long range AWD,Ioniq 5,Small Sport Utility Vehicle 4WD,All-Wheel Drive,165 kW PMSM,260,285,230,34.0,99,110,88,8.5,750
+46960,2024,Hyundai,Ioniq 5 Long range RWD,Ioniq 5,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,168 kW PMSM,303,343,254,30,114,132,98,8.5,700
+46961,2024,Hyundai,Ioniq 5 Standard range RWD,Ioniq 5,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,125 kW PMSM,220,249,185,31,110,127,94,6.3,700
+46955,2024,Hyundai,Ioniq 6 Long range AWD (18 inch Wheels),Ioniq 6,Midsize Cars,All-Wheel Drive,165 kW PMSM,316,338,289,27.2,121,130,111,7.5,600
+46956,2024,Hyundai,Ioniq 6 Long range AWD (20 inch Wheels),Ioniq 6,Midsize Cars,All-Wheel Drive,165 kW PMSM,270,290,246,33,103,111,94,7.5,750
+46957,2024,Hyundai,Ioniq 6 Long range RWD (18 inch Wheels),Ioniq 6,Midsize Cars,Rear-Wheel Drive,168 kW PMSM,361,390,325,24,140,153,127,7.5,550
+46958,2024,Hyundai,Ioniq 6 Long range RWD (20 inch Wheels),Ioniq 6,Midsize Cars,Rear-Wheel Drive,168 kW PMSM,305,333,270,29,117,129,105,7.5,650
+46959,2024,Hyundai,Ioniq 6 Standard Range RWD,Ioniq 6,Midsize Cars,Rear-Wheel Drive,111 kW PMSM,240,264,210,25,135,151,120,6.1,550
+47449,2024,Hyundai,Kona Electric Long Range,Kona,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW PMSM,261,287,230,29.1,116,129,103,6.7,650
+47831,2024,Hyundai,Kona Electric Standard Range,Kona,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,99 kW PMSM,200,220,176,28.5,118,131,105,5.1,650
+46963,2024,Jaguar,I-Pace EV400 (20 inch tires),I-Pace,Small Sport Utility Vehicle 4WD,4-Wheel Drive,147 kW PMSM,246,255,235,39.5,85,89,82,13,900
+46964,2024,Jaguar,I-Pace EV400 (22 inch tires),I-Pace,Small Sport Utility Vehicle 4WD,4-Wheel Drive,147 kW PMSM,217,225,207,44.6,76,79,72,13,1000
+48791,2024,Jeep,Wagoneer S AWD (Falken tire),Wagoneer,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,250 kW DCPM,303,322,280,34.6,97,104,90,9.9,800
+48792,2024,Jeep,Wagoneer S AWD (Pirelli tire),Wagoneer,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,250 kW DCPM,270,289,247,39,87,93,81,9.9,900
+46968,2024,Kia,EV6 AWD GT,EV6,Small Sport Utility Vehicle 4WD,All-Wheel Drive,160 kW PMSM,218,231,202,41,83,88,77,7.7,900
+46969,2024,Kia,EV6 Long Range AWD (19 inch Wheels),EV6,Small Sport Utility Vehicle 4WD,All-Wheel Drive,165 kW PMSM,282,308,251,31.1,109,120,98,8.4,700
+46970,2024,Kia,EV6 Long Range AWD (20 inch Wheels),EV6,Small Sport Utility Vehicle 4WD,All-Wheel Drive,165 kW PMSM,252,275,224,35,96,106,86,8.4,800
+46965,2024,Kia,EV6 Long Range RWD,EV6,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,186 kW PMSM,310,349,262,29,117,134,101,8.7,650
+46966,2024,Kia,EV6 Standard Range RWD,EV6,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,125 kW PMSM,232,263,194,29,117,136,100,6.3,650
+47452,2024,Kia,EV9 Long Range AWD,EV9,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 141 kW PMSM,280,304,250,41,83,91,75,14.5,900
+47453,2024,Kia,EV9 Long Range AWD GT-Line,EV9,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,141 and 141 kW PMSM,270,295,239,42,80,88,72,15.2,950
+47450,2024,Kia,EV9 Long Range RWD,EV9,Standard Sport Utility Vehicle 2WD,Rear-Wheel Drive,160 kW PMSM,304,336,265,38,89,100,78,9.9,850
+47451,2024,Kia,EV9 Standard Range RWD,EV9,Standard Sport Utility Vehicle 2WD,Rear-Wheel Drive,160 kW PMSM,230,256,198,38,88,99,77,7.6,850
+46967,2024,Kia,Niro Electric,Niro,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW PMSM,253,278,223,29,113,126,101,7.5,650
+47832,2024,Lexus,RZ 300e (18 inch wheels),RZ,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC Synchronous,266,290,237,27,125,137,112,11,600
+47833,2024,Lexus,RZ 300e (20 inch wheels),RZ,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC Synchronous,224,242,202,31.5,105,114,96,11,700
+47834,2024,Lexus,RZ 450e AWD (18 inch wheels),RZ,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC Synchronous,220,236,200,31.1,107,115,98,10,700
+47835,2024,Lexus,RZ 450e AWD (20 inch wheels),RZ,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 150 kW AC Synchronous,196,211,178,36,95,102,87,10,800
+47837,2024,Lucid,Air G Touring XR AWD with 20 inch wheels,Air,Large Cars,All-Wheel Drive,178 and 433 kW ACPM,485,493,475,27.9,121,123,119,13,650
+47838,2024,Lucid,Air G Touring XR AWD with 21 inch wheels,Air,Large Cars,All-Wheel Drive,178 and 433 kW ACPM,450,458,440,29.8,113,115,111,13,650
+47836,2024,Lucid,Air G Touring XR AWD with19 inch wheels,Air,Large Cars,All-Wheel Drive,178 and 433 kW ACPM,516,520,511,26.1,129,130,128,13,600
+47454,2024,Lucid,Air Pure RWD with 19 inch wheels,Air,Large Cars,Rear-Wheel Drive,330 kW ACPM,419,428,408,24.6,137,140,134,10,550
+47455,2024,Lucid,Air Pure RWD with 20 inch wheels,Air,Large Cars,Rear-Wheel Drive,330 kW ACPM,394,405,380,25.9,130,134,126,10,600
+47456,2024,Lucid,Air Sapphire AWD,Air,Large Cars,All-Wheel Drive,"310, 310 and 330 kW ACPM",427,439,412,32.1,105,108,101,13,700
+47839,2024,Lucid,Air Touring AWD with 19 inch wheels,Air,Large Cars,All-Wheel Drive,178 and 433 kW ACPM,411,416,405,25.3,133,135,131,10,550
+47840,2024,Lucid,Air Touring AWD with 20 inch wheels,Air,Large Cars,All-Wheel Drive,178 and 433 kW ACPM,382,389,374,27.4,123,125,120,10,600
+47841,2024,Lucid,Air Touring AWD with 21inch wheels,Air,Large Cars,All-Wheel Drive,178 and 433 kW ACPM,365,374,354,28.6,118,121,114,10,650
+46972,2024,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Front-Wheel Drive,135 kW DCPM,114,122,104,30.7,110,119,100,4,700
+47842,2024,Maserati,Grancabrio Folgore,Grancabrio,Subcompact Cars,All-Wheel Drive,"275, 275 and 275 kW DCPM",233,238,227,41.2,82,84,80,17,950
+47843,2024,Maserati,Granturismo Folgore,Granturismo,Subcompact Cars,All-Wheel Drive,"275, 275 and 275 kW DCPM",242,248,235,38.5,87,90,85,12.7,850
+47457,2024,Mercedes-Benz,AMG EQE 4matic Plus,EQE,Midsize Cars,All-Wheel Drive,165 and 165 kW ACPM 3-Phase,230,230,230,46,73,73,74,10.5,1050
+46971,2024,Mercedes-Benz,AMG EQE 4matic Plus (SUV),EQE,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,165 kW PMSM 3-Phase,235,243,225,46,74,77,71,10.8,1050
+47461,2024,Mercedes-Benz,AMG EQS 4matic Plus,EQS,Large Cars,All-Wheel Drive,310 and 310 kW ACPM 6-Phase,305,305,305,41,82,79,85,12.8,900
+47844,2024,Mercedes-Benz,EQB 250 Plus,EQB,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,140 kW ACPM 3-Phase,251,265,234,31.5,107,114,100,8.2,700
+48472,2024,Mercedes-Benz,EQB 300 4matic,EQB,Small Sport Utility Vehicle 4WD,All-Wheel Drive,72 kW ACPM,205,210,199,38.7,87,89,85,8.3,850
+47845,2024,Mercedes-Benz,EQB 350 4matic,EQB,Small Sport Utility Vehicle 4WD,All-Wheel Drive,72 and 96 kW ACPM 3-Phase,207,211,202,38.8,87,89,85,8.2,850
+47458,2024,Mercedes-Benz,EQE 350 4matic,EQE,Midsize Cars,All-Wheel Drive,72 and 144 kW ACPM 6-Phase,280,266,297,37,90,86,96,10.5,850
+47848,2024,Mercedes-Benz,EQE 350 4matic (SUV),EQE,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,71 and 114 kW ACPM 3-Phase,265,274,254,40,85,88,82,10.8,900
+47459,2024,Mercedes-Benz,EQE 350 Plus,EQE,Midsize Cars,Rear-Wheel Drive,215 kW ACPM 6-Phase,298,302,293,34.6,96,98,94,10.5,800
+47846,2024,Mercedes-Benz,EQE 350 Plus (SUV),EQE,Standard Sport Utility Vehicle 2WD,Rear-Wheel Drive,215 kW ACPM 6-Phase,307,324,287,35.7,94,99,88,12.5,800
+47460,2024,Mercedes-Benz,EQE 500 4matic,EQE,Midsize Cars,All-Wheel Drive,100 and 200 kW ACPM 6-Phase,298,302,293,34.6,96,98,94,10.5,800
+47849,2024,Mercedes-Benz,EQE 500 4matic (SUV),EQE,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,31 and 104 kW ACPM 6-Phase,282,289,273,38.6,86,88,83,11.5,850
+47462,2024,Mercedes-Benz,EQS 450 4matic,EQS,Large Cars,All-Wheel Drive,135 and 135 kW ACPM 3-Phase,345,345,345,35.1,95,93,98,12.8,800
+47850,2024,Mercedes-Benz,EQS 450 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,135 and 265 kW ACPM 3-Phase,330,335,324,41,83,84,82,14,900
+47463,2024,Mercedes-Benz,EQS 450 Plus,EQS,Large Cars,Rear-Wheel Drive,265 kW ACPM 6-Phase,352,342,364,35,96,95,98,12.5,800
+47847,2024,Mercedes-Benz,EQS 450 Plus (SUV),EQS,Standard Sport Utility Vehicle 2WD,Rear-Wheel Drive,265 kW ACPM 6-Phase,339,348,328,38.6,86,88,83,14,850
+47464,2024,Mercedes-Benz,EQS 580 4matic,EQS,Large Cars,All-Wheel Drive,265 and 265 kW ACPM 6-Phase,345,337,354,34.9,96,95,98,11.5,800
+47851,2024,Mercedes-Benz,EQS 580 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,135 and 265 kW ACPM 3-Phase,330,337,321,41,83,85,81,14,900
+47465,2024,Mercedes-Benz,EQS 680 4matic Maybach (SUV),EQS,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,310 and 310 kW ACPM 6-Phase,280,277,283,44,76,75,77,12.8,1000
+47852,2024,Mercedes-Benz,EQS 680 4matic Maybach (SUV),EQS,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,174 and 310 kW ACPM 3-Phase,321,320,322,42,81,81,81,14,950
+47854,2024,Nissan,ARIYA ENGAGE FWD 63kWh,ARIYA,Small Station Wagons,Front-Wheel Drive,160 kW AC 3-phase,216,230,199,33.3,101,109,94,10,750
+47853,2024,Nissan,ARIYA ENGAGE e-4ORCE 63kWh,ARIYA,Small Station Wagons,All-Wheel Drive,160 and 160 kW AC 3-phase,205,216,191,35.3,95,101,89,10,800
+47855,2024,Nissan,ARIYA ENGAGE+/EVOLVE+ e-4ORCE 87kWh,ARIYA,Small Station Wagons,All-Wheel Drive,160 and 160 kW AC 3-phase,272,286,254,36.6,92,97,86,13,800
+47856,2024,Nissan,ARIYA EVOLVE+/EMPOWER+ FWD 87kWh,ARIYA,Small Station Wagons,Front-Wheel Drive,178 kW AC 3-phase,289,308,266,34.4,98,105,91,14,750
+47857,2024,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels,ARIYA,Small Station Wagons,All-Wheel Drive,160 and 160 kW AC 3-phase,267,276,256,37.4,90,93,87,14,850
+47858,2024,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 20in. Wheels,ARIYA,Small Station Wagons,All-Wheel Drive,160 and 160 kW AC 3-phase,257,264,248,38.8,87,89,84,14,850
+47859,2024,Nissan,ARIYA VENTURE Plus FWD 87kWh,ARIYA,Small Station Wagons,Front-Wheel Drive,178 kW AC 3-phase,304,325,278,32.7,103,111,95,14,750
+46973,2024,Nissan,LEAF,LEAF,Midsize Cars,Front-Wheel Drive,110 kW DCPM,149,163,131,30.4,111,123,99,8,700
+46974,2024,Nissan,LEAF SV,LEAF,Midsize Cars,Front-Wheel Drive,160 kW DCPM,212,232,188,30.8,109,121,98,11,700
+46975,2024,Polestar,2 Dual Motor (19 Inch Wheels),2,Midsize Cars,All-Wheel Drive,200 kW ACPM,276,290,259,31.7,106,112,100,8,700
+46976,2024,Polestar,2 Dual Motor (20 Inch Wheels),2,Midsize Cars,All-Wheel Drive,135 kW AC Induction,266,280,249,33,102,108,96,8,750
+46977,2024,Polestar,2 Dual Motor Performance Pack,2,Midsize Cars,All-Wheel Drive,110 kW AC Induction,247,260,231,35,95,100,90,8,800
+46978,2024,Polestar,2 Single Motor (19 Inch Wheels),2,Midsize Cars,Rear-Wheel Drive,220 kW ACPM,320,343,292,29.2,115,124,106,8,650
+46979,2024,Polestar,2 Single Motor (20 Inch Wheels),2,Midsize Cars,Rear-Wheel Drive,135 kW AC Induction,307,329,280,30,111,119,102,8,700
+48793,2024,Porsche,Macan 4 Electric,Macan,Small Sport Utility Vehicle 4WD,All-Wheel Drive,175 and 280 kW ACPM,308,333,277,34.5,98,107,89,11.5,800
+48794,2024,Porsche,Macan Turbo Electric,Macan,Small Sport Utility Vehicle 4WD,All-Wheel Drive,175 and 490 kW ACPM,288,309,262,36.9,91,99,84,11.5,850
+47474,2024,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,234 and 235 kW ACPM,235,234,236,42.0,80,80,80,10.5,950
+47860,2024,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,190 and 235 kW ACPM,230,230,230,42.8,78,78,78,10.5,950
+47467,2024,Porsche,Taycan 4S Performance Battery,Taycan,Compact Cars,All-Wheel Drive,150 and 254 kW ACPM,206,206,206,41,82,82,82,9.5,900
+47466,2024,Porsche,Taycan 4S Performance Battery Plus,Taycan,Compact Cars,All-Wheel Drive,150 and 234 kW ACPM,235,233,237,42.3,80,79,81,10.5,950
+47468,2024,Porsche,Taycan GTS,Taycan,Compact Cars,All-Wheel Drive,234 kW ACPM,246,247,244,40.7,83,83,82,10.5,900
+47469,2024,Porsche,Taycan GTS Sport Turismo,Taycan,Compact Cars,All-Wheel Drive,254 kW ACPM,233,234,232,42.1,80,80,80,10.5,950
+47471,2024,Porsche,Taycan Performance Battery,Taycan,Compact Cars,Rear-Wheel Drive,280 kW ACPM,208,198,220,40.7,83,79,88,9.5,900
+47470,2024,Porsche,Taycan Performance Battery Plus,Taycan,Compact Cars,Rear-Wheel Drive,280 kW ACPM,242,229,258,41.2,82,78,88,10.5,950
+47472,2024,Porsche,Taycan Turbo,Taycan,Compact Cars,All-Wheel Drive,235 kW ACPM,238,240,235,41.8,81,81,80,10.5,950
+47475,2024,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,234 kW ACPM,233,235,230,43,79,80,78,10.5,950
+47473,2024,Porsche,Taycan Turbo S,Taycan,Compact Cars,All-Wheel Drive,254 kW ACPM,222,227,216,44.5,75,76,74,10.5,1000
+47476,2024,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,All-Wheel Drive,235 kW ACPM,222,227,216,44.5,75,76,74,10.5,1000
+47890,2024,Rivian,R1S AT Performance Dual Standard Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,277,288,263,51.6,65,68,62,12.5,1150
+47885,2024,Rivian,R1S All-Terrain Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,307,322,288,49.2,68,72,64,13,1100
+47886,2024,Rivian,R1S All-Terrain Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,355,379,326,46.1,73,78,67,14.5,1050
+47887,2024,Rivian,R1S All-Terrain Dual Standard Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,277,288,263,51.6,65,68,62,12.5,1150
+47888,2024,Rivian,R1S All-Terrain Performance Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,307,322,288,49.2,68,72,64,13,1100
+47889,2024,Rivian,R1S All-Terrain Performance Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,355,379,326,46.1,73,78,67,14.5,1050
+47477,2024,Rivian,R1S All-Terrain Quad Large (20 inch),R1S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"162, 162, 163 and 135 kW ACPM 3-Phase",274,285,261,53.7,63,65,60,13,1200
+47891,2024,Rivian,R1S Dual Large (21in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,352,368,332,43.2,78,82,74,13,950
+47892,2024,Rivian,R1S Dual Large (22in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,341,359,319,44.7,75,80,71,13,1000
+47893,2024,Rivian,R1S Dual Max (21in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,400,429,365,40.9,82,89,76,14.5,900
+47894,2024,Rivian,R1S Dual Max (22in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,380,407,347,43.3,78,84,72,14.5,950
+47895,2024,Rivian,R1S Dual Standard (21in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,270,282,255,45.2,75,78,71,11.5,1000
+47896,2024,Rivian,R1S Dual Standard (22in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,255,268,239,48.0,70,74,66,11.5,1100
+47897,2024,Rivian,R1S Dual Standard Plus (21in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,315,327,301,43.8,77,80,74,12.5,1000
+47898,2024,Rivian,R1S Dual Standard Plus (22in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,300,314,283,46.7,72,76,68,12.5,1050
+47899,2024,Rivian,R1S Performance Dual Large (21in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,352,368,332,43.2,78,82,74,13,950
+47900,2024,Rivian,R1S Performance Dual Large (22in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,341,359,319,44.7,75,80,71,13,1000
+47901,2024,Rivian,R1S Performance Dual Max (21in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,400,429,365,40.9,82,89,76,14.5,900
+47902,2024,Rivian,R1S Performance Dual Max (22in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,380,407,347,43.3,78,84,72,14.5,950
+47903,2024,Rivian,R1S Performance Dual Standard (22in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,300,314,283,46.7,72,76,68,12.5,1050
+47904,2024,Rivian,R1S Performance Dual Standard Plus (21in),R1S,Standard Sport Utility Vehicle 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,315,327,301,43.8,77,80,74,12.5,1000
+47905,2024,Rivian,R1S Quad Large (20in),R1S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"162, 162, 162 and 162 kW AC 3-Phase",289,307,267,52.4,64,69,60,13,1200
+47906,2024,Rivian,R1S Quad Large (21in),R1S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"162, 162, 162 and 162 kW AC 3-Phase",321,339,299,47.4,71,75,66,13,1050
+47907,2024,Rivian,R1S Quad Large (22in),R1S,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"162, 162, 162 and 162 kW AC 3-Phase",303,322,279,49.4,68,73,63,13,1100
+47867,2024,Rivian,R1T AT Performance Dual Standard Plus (20in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,277,288,263,51.6,65,68,62,12.5,1150
+47861,2024,Rivian,R1T All-Terrain Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,307,322,288,49.2,68,72,64,13,1100
+47862,2024,Rivian,R1T All-Terrain Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,355,379,326,46.1,73,78,67,14.5,1050
+47863,2024,Rivian,R1T All-Terrain Dual Standard Plus (20in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,277,288,263,51.6,65,68,62,12.5,1150
+47864,2024,Rivian,R1T All-Terrain Performance Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,307,322,288,49.2,68,72,64,13,1100
+47865,2024,Rivian,R1T All-Terrain Performance Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,355,379,326,46.1,73,78,67,14.5,1050
+47866,2024,Rivian,R1T All-Terrain Quad Large (20in),R1T,Standard Pickup Trucks 4WD,All-Wheel Drive,"162, 162, 162 and 162 kW AC 3-Phase",274,285,261,53.7,63,65,60,13,1200
+47868,2024,Rivian,R1T Dual Large (21in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,352,368,332,43.2,78,82,74,13,950
+47869,2024,Rivian,R1T Dual Large (22in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,341,360,318,44.5,76,80,71,13,1000
+47870,2024,Rivian,R1T Dual Max (21in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,410,439,374,39.9,84,91,77,14.5,900
+47871,2024,Rivian,R1T Dual Max (22in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,380,407,347,43.3,78,84,72,14.5,950
+47872,2024,Rivian,R1T Dual Standard (21in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,270,282,255,45.2,75,78,71,11.5,1000
+47873,2024,Rivian,R1T Dual Standard (22in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,255,268,239,48.0,70,74,66,11.5,1100
+47874,2024,Rivian,R1T Dual Standard Plus (21in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,315,327,301,43.8,77,80,74,12.5,1000
+47875,2024,Rivian,R1T Dual Standard Plus (22in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,300,314,283,46.7,72,76,68,12.5,1050
+47876,2024,Rivian,R1T Performance Dual Large (21in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,352,368,332,43.2,78,82,74,13,950
+47877,2024,Rivian,R1T Performance Dual Large (22in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,341,360,318,44.5,76,80,71,13,1000
+47878,2024,Rivian,R1T Performance Dual Max (21in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,410,439,374,39.9,84,91,77,14.5,900
+47879,2024,Rivian,R1T Performance Dual Max (22in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,380,407,347,43.3,78,84,72,14.5,950
+47880,2024,Rivian,R1T Performance Dual Standard Plus (21in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,315,327,301,43.8,77,80,74,12.5,1000
+47881,2024,Rivian,R1T Performance Dual Standard Plus (22in),R1T,Standard Pickup Trucks 4WD,Part-time 4-Wheel Drive,208 and 208 kW ACPM,300,314,283,46.7,72,76,68,12.5,1050
+47882,2024,Rivian,R1T Quad Large (20in),R1T,Standard Pickup Trucks 4WD,All-Wheel Drive,"162, 162, 162 and 162 kW AC 3-Phase",289,307,267,52.4,64,69,60,13,1200
+47883,2024,Rivian,R1T Quad Large (21in),R1T,Standard Pickup Trucks 4WD,All-Wheel Drive,"162, 162, 162 and 162 kW AC 3-Phase",328,342,310,46.1,73,76,69,13,1050
+47884,2024,Rivian,R1T Quad Large (22in),R1T,Standard Pickup Trucks 4WD,All-Wheel Drive,"162, 162, 162 and 162 kW AC 3-Phase",303,322,279,49.4,68,73,63,13,1100
+47480,2024,Rolls-Royce,Spectre (22 inch wheels),Spectre,Compact Cars,All-Wheel Drive,190 and 360 kW EESM,291,277,309,41.5,81,77,86,11,950
+47481,2024,Rolls-Royce,Spectre (23 inch wheels),Spectre,Compact Cars,All-Wheel Drive,190 and 360 kW EESM,266,252,283,45.5,74,71,79,11,1000
+47478,2024,Rolls-Royce,Spectre Black Badge (22 inch wheels),Spectre,Compact Cars,All-Wheel Drive,190 and 360 kW EESM,280,264,300,43.2,78,74,84,11,950
+47479,2024,Rolls-Royce,Spectre Black Badge (23 inch wheels),Spectre,Compact Cars,All-Wheel Drive,190 and 360 kW EESM,264,253,277,45.9,73,71,77,11,1050
+47482,2024,Subaru,Solterra AWD,Solterra,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 80 kW AC Synchronous,227,245,205,32,104,114,94,11,700
+47483,2024,Subaru,Solterra Limited/Touring AWD,Solterra,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 80 kW AC Synchronous,222,240,200,33,102,111,93,11,750
+47908,2024,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,All-Wheel Drive,84 and 191 kW ACPM 3-Phase,342,357,323,25.8,130,137,124,9.4,600
+48473,2024,Tesla,Model 3 Long Range AWD-E,Model 3,Midsize Cars,All-Wheel Drive,191 kW ACPM 3-Phase,341,355,324,26.4,128,133,122,10,600
+48795,2024,Tesla,Model 3 Long Range RWD,Model 3,Midsize Cars,Rear-Wheel Drive,192 kW ACPM 3-Phase,363,383,339,24.6,137,145,128,10.5,550
+48796,2024,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,All-Wheel Drive,85 and 192 kW ACPM 3-Phase,303,315,288,30.1,112,117,107,10,700
+47909,2024,Tesla,Model 3 RWD,Model 3,Midsize Cars,Rear-Wheel Drive,192 kW ACPM 3-Phase,272,286,255,25.4,132,140,125,10.5,550
+47910,2024,Tesla,Model S,Model S,Large Cars,All-Wheel Drive,247 and 247 kW ACPM 3-Phase,402,418,382,27.7,122,127,116,15,600
+47911,2024,Tesla,Model S Plaid (19in wheels),Model S,Large Cars,All-Wheel Drive,"250, 250 and 250 kW ACPM 3-Phase",359,372,343,31.5,107,111,103,15,700
+47912,2024,Tesla,Model S Plaid (21in wheels),Model S,Large Cars,All-Wheel Drive,"250, 250 and 250 kW ACPM 3-Phase",320,332,305,35.2,96,100,91,15,800
+47915,2024,Tesla,Model X,Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,243 and 243 kW ACPM 3-Phase,335,348,319,33.6,100,104,96,14,750
+47916,2024,Tesla,Model X Plaid (20in wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"230, 230 and 230 kW ACPM 3-Phase",326,341,308,34.5,98,102,92,14,800
+47917,2024,Tesla,Model X Plaid (22in wheels),Model X,Standard Sport Utility Vehicle 4WD,All-Wheel Drive,"230, 230 and 230 kW ACPM 3-Phase",300,312,285,37.3,90,94,86,14,850
+47913,2024,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,91 and 200 kW AC Induction,310,322,296,28.7,117,122,112,9,650
+48474,2024,Tesla,Model Y Long Range AWD-I,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,200 kW ACPM 3-Phase,308,322,291,28.6,118,123,112,9,650
+48475,2024,Tesla,Model Y Long Range RWD,Model Y,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,221 kW ACPM 3-Phase,320,339,297,28.1,120,128,112,11,650
+47914,2024,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,All-Wheel Drive,135 and 243 kW AC Induction,279,294,260,32.2,105,111,98,9.8,700
+48476,2024,Tesla,Model Y RWD,Model Y,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,203 kW ACPM 3-Phase,260,276,241,28.0,120,128,112,9,650
+47918,2024,Toyota,bZ4X,bZ4X,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC Synchronous,252,274,225,28.3,119,131,107,11,650
+47920,2024,Toyota,bZ4X AWD,bZ4X,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 80 kW AC Synchronous,228,248,204,32,104,114,94,11,700
+47919,2024,Toyota,bZ4X Limited,bZ4X,Small Sport Utility Vehicle 2WD,Front-Wheel Drive,150 kW AC Synchronous,236,254,214,30.1,112,121,102,11,700
+47921,2024,Toyota,bZ4X Limited AWD,bZ4X,Small Sport Utility Vehicle 4WD,All-Wheel Drive,80 and 80 kW AC Synchronous,222,241,199,33,102,112,92,11,750
+47487,2024,Vinfast,VF 9 Eco,VF 9,Special Purpose Vehicle 4WD,All-Wheel Drive,300 kW ACPM 3-Phase,330,345,311,44.9,75,79,71,15,1000
+47488,2024,Vinfast,VF 9 Plus,VF 9,Special Purpose Vehicle 4WD,All-Wheel Drive,260 kW ACPM 3-Phase,291,302,278,49.1,69,71,66,15,1100
+47922,2024,Volkswagen,ID.4,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,210 kW AC 3-Phase,206,220,189,31.6,107,115,98,6,700
+47485,2024,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,All-Wheel Drive,105 and 209  kW AC 3-Phase,263,277,245,33.0,102,108,96,8,750
+47486,2024,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,All-Wheel Drive,105 and 209  kW AC 3-Phase,263,277,245,33.0,102,108,96,8,750
+47484,2024,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,209 kW AC 3-Phase,291,313,264,29.8,113,122,104,8,650
+47923,2024,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,210 kW AC 3-Phase,291,313,264,29.8,113,122,104,8,650
+47924,2024,Volkswagen,ID.4 S,ID.4,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,210 kW AC 3-Phase,206,220,189,31.6,107,115,98,6,700
+46980,2024,Volvo,C40 Recharge,C40,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,110 kW AC Induction,297,324,265,31.5,107,118,96,8,700
+46982,2024,Volvo,C40 Recharge twin,C40,Small Sport Utility Vehicle 4WD,All-Wheel Drive,135 kW AC Induction,257,275,236,34.2,99,106,91,8,750
+46981,2024,Volvo,XC40 Recharge,XC40,Small Sport Utility Vehicle 2WD,Rear-Wheel Drive,220 kW ACPM,293,321,259,31.7,106,118,95,8,700
+46983,2024,Volvo,XC40 Recharge twin,XC40,Small Sport Utility Vehicle 4WD,All-Wheel Drive,110 kW AC Induction,254,273,231,34.5,98,106,90,8,800

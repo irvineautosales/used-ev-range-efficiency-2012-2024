@@ -1,0 +1,213 @@
+{
+ "base": "used-ev-range-efficiency-2012-2024",
+ "rows": 763,
+ "cols": [
+  "epa_id",
+  "year",
+  "make",
+  "model",
+  "base_model",
+  "vehicle_class",
+  "drive",
+  "motor",
+  "epa_range_mi",
+  "range_city_mi",
+  "range_highway_mi",
+  "kwh_per_100mi",
+  "mpge_combined",
+  "mpge_city",
+  "mpge_highway",
+  "charge_240v_hours",
+  "annual_fuel_cost_usd_epa"
+ ],
+ "facts": [
+  "763 EPA-tested EV configurations from model years 2012-2024 (8 in 2012, 266 in 2024) from 42 makes.",
+  "Median EPA range rose from 82.0 miles (2012) to 212.5 (2018) and 282.5 miles (2024).",
+  "40.6% of 2024 EV configurations are rated at 300+ miles, vs 20.8% in 2018.",
+  "Longest EPA range in the set: 2022 Lucid Air Dream R AWD w/19 inch wheels at 520 miles.",
+  "Most efficient: 2023 Hyundai Ioniq 6 Long range RWD (18 inch Wheels) at 23.6 kWh/100 mi. Median electric pickup uses 47.9 kWh/100 mi vs 31.4 for compact/midsize cars."
+ ],
+ "key": [
+  [
+   "EV configurations",
+   "763"
+  ],
+  [
+   "Median range 2012",
+   "82.0 mi"
+  ],
+  [
+   "Median range 2024",
+   "282.5 mi"
+  ],
+  [
+   "Makes",
+   "42"
+  ]
+ ],
+ "preview_title": "Preview: EPA range of common used EVs (min-max across years and versions)",
+ "preview": {
+  "cols": [
+   "model",
+   "model_years",
+   "range_min_mi",
+   "range_max_mi",
+   "best_kwh_per_100mi",
+   "configs"
+  ],
+  "rows": [
+   [
+    "Nissan Leaf",
+    "2012-2022",
+    73,
+    226,
+    29,
+    20
+   ],
+   [
+    "Tesla Model 3",
+    "2017-2024",
+    220,
+    363,
+    23.7,
+    33
+   ],
+   [
+    "Tesla Model Y",
+    "2020-2024",
+    244,
+    330,
+    26.0,
+    18
+   ],
+   [
+    "Tesla Model S",
+    "2012-2024",
+    139,
+    405,
+    27.7,
+    63
+   ],
+   [
+    "Chevrolet Bolt",
+    "2017-2023",
+    238,
+    259,
+    28.1,
+    7
+   ],
+   [
+    "Chevrolet Bolt EUV",
+    "2022-2023",
+    247,
+    247,
+    29.4,
+    2
+   ],
+   [
+    "Volkswagen ID.4",
+    "2021-2024",
+    206,
+    291,
+    29.8,
+    21
+   ],
+   [
+    "Hyundai Kona Electric",
+    "2019-2024",
+    200,
+    261,
+    27,
+    7
+   ],
+   [
+    "Hyundai Ioniq 5",
+    "2022-2024",
+    220,
+    303,
+    30,
+    6
+   ],
+   [
+    "Kia Niro Electric",
+    "2019-2024",
+    239,
+    253,
+    29,
+    6
+   ],
+   [
+    "Kia Soul Electric",
+    "2015-2020",
+    93,
+    243,
+    29.2,
+    6
+   ],
+   [
+    "Kia EV6",
+    "2022-2024",
+    206,
+    310,
+    28.0,
+    13
+   ],
+   [
+    "Ford Mustang Mach-E",
+    "2021-2024",
+    211,
+    320,
+    31.8,
+    29
+   ],
+   [
+    "BMW i3",
+    "2014-2021",
+    81,
+    153,
+    27,
+    13
+   ],
+   [
+    "Jaguar I-Pace",
+    "2019-2024",
+    217,
+    246,
+    39.5,
+    7
+   ],
+   [
+    "Audi e-tron",
+    "2019-2024",
+    181,
+    249,
+    39.7,
+    19
+   ],
+   [
+    "Polestar 2",
+    "2021-2024",
+    233,
+    320,
+    29.2,
+    12
+   ],
+   [
+    "Fiat 500e",
+    "2013-2024",
+    84,
+    149,
+    29,
+    9
+   ],
+   [
+    "Ford F-150 Lightning",
+    "2022-2024",
+    230,
+    320,
+    47.9,
+    10
+   ]
+  ]
+ }
+}
