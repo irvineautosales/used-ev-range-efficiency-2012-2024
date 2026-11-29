@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Used EV range and efficiency: EPA data for model-year 2012-2024 electric vehicles</title><meta name="description" content="The EPA-rated range, city and highway range, energy use (kWh per 100 miles), MPGe and 240-volt charging time of every electric vehicle configuration from m">
+<style>body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:860px;margin:0 auto;padding:24px 16px;color:#1f2328;background:#fff}
+a{color:#c2410c}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:14px}th,td{border:1px solid #d0d7de;padding:4px 8px;text-align:left}
+code{background:#f6f8fa;padding:1px 4px;border-radius:4px}pre{background:#f6f8fa;padding:12px;overflow-x:auto}.dl{background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:8px 16px}
+footer{margin-top:40px;font-size:14px;color:#57606a}</style></head><body>
+<div class="dl"><strong>Download:</strong><ul><li><a href="used-ev-range-efficiency-2012-2024.csv" download>used-ev-range-efficiency-2012-2024.csv</a> (106 KB)</li><li><a href="used-ev-range-efficiency-2012-2024.json" download>used-ev-range-efficiency-2012-2024.json</a> (316 KB)</li></ul><a href="https://github.com/irvineautosales/used-ev-range-efficiency-2012-2024">Source and rebuild script on GitHub</a></div>
+<h1>Used EV range and efficiency: EPA data for model-year 2012-2024 electric vehicles</h1>
+<p>The EPA-rated range, city and highway range, energy use (kWh per 100 miles), MPGe and 240-volt charging time of every electric vehicle configuration from model years 2012 to 2024 - a reference for anyone comparing used EVs. Taken from the official fueleconomy.gov file.</p>
+<ul>
+<li><strong>Dataset page:</strong> <a href="https://www.irvineautosales.com/tools/used-ev-range-efficiency-2012-2024/">https://www.irvineautosales.com/tools/used-ev-range-efficiency-2012-2024/</a></li>
+<li><strong>Publisher:</strong> Irvine Used Cars (irvineautosales.com), Irvine, California</li>
+<li><strong>Source:</strong> U.S. EPA and U.S. DOE, fueleconomy.gov (vehicles.csv) - <a href="https://www.fueleconomy.gov/feg/download.shtml">https://www.fueleconomy.gov/feg/download.shtml</a></li>
+<li><strong>Source data as of / retrieved:</strong> fueleconomy.gov file updated 2026-11-20 / retrieved 2026-11-28</li>
+<li><strong>Coverage:</strong> United States, battery-electric vehicles, model years 2012-2024</li>
+<li><strong>License of this processed dataset:</strong> CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) - please credit "Irvine Used Cars, irvineautosales.com" and link to the dataset page.</li>
+<li><strong>License of the source:</strong> U.S. federal government work (EPA/DOE), public domain in the U.S.</li>
+</ul>
+<h2>Files</h2>
+<ul>
+<li><code>used-ev-range-efficiency-2012-2024.csv</code> - 763 rows, 109 KB</li>
+<li><code>used-ev-range-efficiency-2012-2024.json</code> - 763 rows, 324 KB</li>
+<li><code>build_dataset.py</code> + <code>common.py</code> - the scripts that download the official source files and rebuilds everything (Python 3, standard library only).</li>
+</ul>
+<h2>Data dictionary</h2>
+<h3><code>used-ev-range-efficiency-2012-2024.csv</code> / <code>.json</code></h3>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>epa_id</code></td>
+<td>fueleconomy.gov vehicle record id.</td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td>Model year.</td>
+</tr>
+<tr>
+<td><code>make</code></td>
+<td>Manufacturer brand.</td>
+</tr>
+<tr>
+<td><code>model</code></td>
+<td>Model name and version as EPA lists it.</td>
+</tr>
+<tr>
+<td><code>base_model</code></td>
+<td>EPA base model name.</td>
+</tr>
+<tr>
+<td><code>vehicle_class</code></td>
+<td>EPA size class.</td>
+</tr>
+<tr>
+<td><code>drive</code></td>
+<td>Drive type.</td>
+</tr>
+<tr>
+<td><code>motor</code></td>
+<td>Electric motor description from EPA (e.g. "80 kW DCPM").</td>
+</tr>
+<tr>
+<td><code>epa_range_mi</code></td>
+<td>EPA combined range in miles (new vehicle).</td>
+</tr>
+<tr>
+<td><code>range_city_mi</code></td>
+<td>EPA city range in miles.</td>
+</tr>
+<tr>
+<td><code>range_highway_mi</code></td>
+<td>EPA highway range in miles.</td>
+</tr>
+<tr>
+<td><code>kwh_per_100mi</code></td>
+<td>Electricity use, kWh per 100 miles (lower is better).</td>
+</tr>
+<tr>
+<td><code>mpge_combined</code></td>
+<td>Combined MPGe.</td>
+</tr>
+<tr>
+<td><code>mpge_city</code></td>
+<td>City MPGe.</td>
+</tr>
+<tr>
+<td><code>mpge_highway</code></td>
+<td>Highway MPGe.</td>
+</tr>
+<tr>
+<td><code>charge_240v_hours</code></td>
+<td>EPA-listed time to charge at 240 V, hours (blank when not listed).</td>
+</tr>
+<tr>
+<td><code>annual_fuel_cost_usd_epa</code></td>
+<td>EPA estimated annual electricity cost in USD (EPA price and 15,000 miles/year assumptions).</td>
+</tr>
+</tbody>
+</table>
+<h2>Method and caveats</h2>
+<ul>
+<li>EPA range is for a new car with a new battery. A used EV can have less range because of battery wear; ask for a battery health report.</li>
+<li>One row per EPA configuration (wheels, battery and motor options are separate rows).</li>
+<li>Real-world range also drops in cold weather and at sustained highway speed.</li>
+<li>Plug-in hybrids are not included here; see the used car fuel economy dataset for them.</li>
+</ul>
+<h2>Key findings (computed from this release)</h2>
+<ol>
+<li>763 EPA-tested EV configurations from model years 2012-2024 (8 in 2012, 266 in 2024) from 42 makes.</li>
+<li>Median EPA range rose from 82.0 miles (2012) to 212.5 (2018) and 282.5 miles (2024).</li>
+<li>40.6% of 2024 EV configurations are rated at 300+ miles, vs 20.8% in 2018.</li>
+<li>Longest EPA range in the set: 2022 Lucid Air Dream R AWD w/19 inch wheels at 520 miles.</li>
+<li>Most efficient: 2023 Hyundai Ioniq 6 Long range RWD (18 inch Wheels) at 23.6 kWh/100 mi. Median electric pickup uses 47.9 kWh/100 mi vs 31.4 for compact/midsize cars.</li>
+</ol>
+<h2>How to cite</h2>
+<p>Irvine Used Cars (2026). <em>Used EV range and efficiency: EPA data for model-year 2012-2024 electric vehicles</em> (release 2026-11-28). Based on U.S. EPA and U.S. DOE, fueleconomy.gov (vehicles.csv). <a href="https://www.irvineautosales.com/tools/used-ev-range-efficiency-2012-2024/">https://www.irvineautosales.com/tools/used-ev-range-efficiency-2012-2024/</a></p>
+<p>This dataset is provided as-is for information; it is not legal, tax or safety advice. Always confirm with the official source.</p>
+<footer>Published by Irvine Used Cars, Irvine, California. Data is provided as is; not legal, tax or financial advice.</footer>
+</body></html>
